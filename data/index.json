@@ -441,6 +441,16 @@
       "count": 11,
       "itemMedian": 40.0,
       "shipMedian": 5.99
+     },
+     {
+      "date": "2026-12-29",
+      "median": 45.99,
+      "p25": 40.0,
+      "p75": 53.0,
+      "low": 33.29,
+      "count": 11,
+      "itemMedian": 40.0,
+      "shipMedian": 5.99
      }
     ],
     "deals": [
@@ -449,7 +459,7 @@
       "price": 33.29,
       "item": 33.29,
       "ship": 0.0,
-      "url": "https://www.ebay.com/itm/168953729394?_skw=mcdonalds+pokemon+2026+complete+set+15+cards&hash=item27566d5172:g:vtEAAeSwxJtq9Uqs&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiI5iK5On%2BljHONJcgaD%2BbDaMmbcWHD0TDDRkXugnFlcITB4VJnJ6iEls7vI0edmn%2FuQHpuqY6lG6G2hRDvstyaLoGtld%2FDRt1iAO5Vx5LXfIcvjWDCtsl%2Fuqmbuhys0d8bViC%2FRjCPCHr%2F66ZOURxJrA5fsimzTBev0n6hJ2S1DGep3fBG1GRX17x5H88MnbfWLHWI1hoQgrUvxALXpTaZCuxCIwV%2F0AubiNdWTlKTg72ukMvPyLk03tS%2BU8PbeyGRsUprzddoYcyFKrHDjLNQqKxgjoUyNih1TpUTnAnGyWKQzJ2Bs0Dy6v1txK1dtqVo2FLHe7EUtFY9sKQEQLyQT",
+      "url": "https://www.ebay.com/itm/168953729394?_skw=mcdonalds+pokemon+2026+complete+set+15+cards&hash=item27566d5172:g:vtEAAeSwxJtq9Uqs&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiI5iK5On%2BljHONJcgaD%2BbDaMmbcWHD0TDDRkXugnFlcITB4VJnJ6iEls7vI0edmn%2FuQHpuqY6lG6G2hRDvstyaLoGtld%2FDRt1iAO5Vx5LXfIcvjWDCtsl%2Fuqmbuhys0d8a3D2MmUST8XNu7O0R4KYZR8m4cvJueUK5zHzgs%2F12xdlnLyA3lamsk%2FMthFgxD6s8cwni%2Bt7Kj%2FzlKxJfLWyw4nYCDr9KOJfS9VLDwQwuhy2U%2F4sY72KxxzkM3hMeAntn9Rtmh1V2GtwgVYcYsNi1m8nS2NCrckXLDKekKdwyt37aNibfeY5YDYXF%2F3EEZLZ0T%2BJe%2FH%2FwGgFPJFNW7msoq",
       "below": 0.276,
       "image": "https://i.ebayimg.com/images/g/vtEAAeSwxJtq9Uqs/s-l225.jpg"
      }
@@ -460,55 +470,51 @@
    "insights": {
     "since": "2026-11-11",
     "sellers": {
-     "listings": 2533,
-     "sellers": 1289,
+     "listings": 2534,
+     "sellers": 1304,
      "top1": 0.009,
      "top3": 0.024,
-     "top10": 0.06,
-     "one": 0.612
+     "top10": 0.059,
+     "one": 0.616
     },
     "auctions": {
      "window": 30,
-     "sold": 575,
+     "sold": 563,
      "items": {
       "pokemon-2026-004": {
-       "n": 120,
-       "median": 4.4
+       "n": 116,
+       "median": 4.38
       },
       "pokemon-2026-005": {
-       "n": 122,
-       "median": 5.3
+       "n": 120,
+       "median": 5.33
       },
       "pokemon-2026-006": {
        "n": 52,
        "median": 2.35
       },
       "pokemon-2026-007": {
-       "n": 19,
-       "median": 2.07
+       "n": 18,
+       "median": 2.04
       },
       "pokemon-2026-008": {
-       "n": 24,
+       "n": 23,
        "median": 2.36
       },
       "pokemon-2026-009": {
-       "n": 26,
-       "median": 2.12
+       "n": 25,
+       "median": 2.08
       },
       "pokemon-2026-012": {
        "n": 53,
        "median": 2.96
       },
       "pokemon-2026-013": {
-       "n": 37,
+       "n": 35,
        "median": 2.56
       },
-      "pokemon-2026-014": {
-       "n": 28,
-       "median": 2.36
-      },
       "pokemon-2026-015": {
-       "n": 9,
+       "n": 10,
        "median": 1.86
       },
       "pokemon-2026-001": {
@@ -530,111 +536,115 @@
       "pokemon-2026-011": {
        "n": 15,
        "median": 2.36
+      },
+      "pokemon-2026-014": {
+       "n": 26,
+       "median": 2.41
       }
      }
     },
     "sales": {
      "window": 30,
-     "sold": 4445,
-     "closed": 4819,
-     "rate": 0.922,
+     "sold": 4352,
+     "closed": 4740,
+     "rate": 0.918,
      "days": 5,
      "items": {
-      "pokemon-2026-013": {
-       "sold": 232,
-       "closed": 249,
-       "rate": 0.932,
-       "days": 4
-      },
-      "pokemon-2026-002": {
-       "sold": 139,
-       "closed": 169,
-       "rate": 0.822,
-       "days": 5
-      },
-      "pokemon-2026-012": {
-       "sold": 411,
-       "closed": 438,
-       "rate": 0.938,
-       "days": 5
-      },
-      "pokemon-2026-007": {
-       "sold": 213,
-       "closed": 227,
-       "rate": 0.938,
-       "days": 5
-      },
-      "pokemon-2026-004": {
-       "sold": 431,
-       "closed": 456,
-       "rate": 0.945,
-       "days": 4
+      "pokemon-2026-003": {
+       "sold": 181,
+       "closed": 211,
+       "rate": 0.858,
+       "days": 6
       },
       "pokemon-2026-005": {
-       "sold": 701,
-       "closed": 736,
-       "rate": 0.952,
+       "sold": 700,
+       "closed": 737,
+       "rate": 0.95,
        "days": 7
-      },
-      "pokemon-2026-008": {
-       "sold": 211,
-       "closed": 238,
-       "rate": 0.887,
-       "days": 5
-      },
-      "pokemon-2026-015": {
-       "sold": 232,
-       "closed": 255,
-       "rate": 0.91,
-       "days": 5
-      },
-      "pokemon-2026-001": {
-       "sold": 213,
-       "closed": 235,
-       "rate": 0.906,
-       "days": 5
-      },
-      "pokemon-2026-003": {
-       "sold": 184,
-       "closed": 214,
-       "rate": 0.86,
-       "days": 6
-      },
-      "pokemon-2026-006": {
-       "sold": 243,
-       "closed": 279,
-       "rate": 0.871,
-       "days": 5
-      },
-      "pokemon-2026-009": {
-       "sold": 219,
-       "closed": 238,
-       "rate": 0.92,
-       "days": 6
-      },
-      "pokemon-2026-010": {
-       "sold": 223,
-       "closed": 251,
-       "rate": 0.888,
-       "days": 5
-      },
-      "pokemon-2026-011": {
-       "sold": 245,
-       "closed": 273,
-       "rate": 0.897,
-       "days": 5
-      },
-      "pokemon-2026-014": {
-       "sold": 364,
-       "closed": 376,
-       "rate": 0.968,
-       "days": 5
       },
       "pokemon-2026-SET": {
        "sold": 184,
        "closed": 185,
        "rate": 0.995,
        "days": 16
+      },
+      "pokemon-2026-004": {
+       "sold": 421,
+       "closed": 446,
+       "rate": 0.944,
+       "days": 4
+      },
+      "pokemon-2026-008": {
+       "sold": 205,
+       "closed": 232,
+       "rate": 0.884,
+       "days": 5
+      },
+      "pokemon-2026-006": {
+       "sold": 235,
+       "closed": 271,
+       "rate": 0.867,
+       "days": 5
+      },
+      "pokemon-2026-011": {
+       "sold": 235,
+       "closed": 264,
+       "rate": 0.89,
+       "days": 5
+      },
+      "pokemon-2026-001": {
+       "sold": 214,
+       "closed": 237,
+       "rate": 0.903,
+       "days": 5
+      },
+      "pokemon-2026-002": {
+       "sold": 131,
+       "closed": 162,
+       "rate": 0.809,
+       "days": 5
+      },
+      "pokemon-2026-007": {
+       "sold": 210,
+       "closed": 223,
+       "rate": 0.942,
+       "days": 4
+      },
+      "pokemon-2026-009": {
+       "sold": 210,
+       "closed": 231,
+       "rate": 0.909,
+       "days": 6
+      },
+      "pokemon-2026-010": {
+       "sold": 216,
+       "closed": 244,
+       "rate": 0.885,
+       "days": 5
+      },
+      "pokemon-2026-012": {
+       "sold": 403,
+       "closed": 434,
+       "rate": 0.929,
+       "days": 6
+      },
+      "pokemon-2026-013": {
+       "sold": 226,
+       "closed": 243,
+       "rate": 0.93,
+       "days": 4
+      },
+      "pokemon-2026-014": {
+       "sold": 354,
+       "closed": 366,
+       "rate": 0.967,
+       "days": 5
+      },
+      "pokemon-2026-015": {
+       "sold": 227,
+       "closed": 254,
+       "rate": 0.894,
+       "days": 5
       }
      }
     }
@@ -650,8 +660,8 @@
    "refresh": "daily",
    "currency": "USD",
    "source": "eBay US active listings (median asking price)",
-   "days": 45,
-   "lastUpdate": "2026-12-28"
+   "days": 46,
+   "lastUpdate": "2026-12-29"
   },
   "boo-buckets-2026": {
    "fullSet": {
@@ -1103,6 +1113,16 @@
       "count": 17,
       "itemMedian": 39.99,
       "shipMedian": 9.76
+     },
+     {
+      "date": "2026-12-29",
+      "median": 49.75,
+      "p25": 34.85,
+      "p75": 92.38,
+      "low": 24.62,
+      "count": 17,
+      "itemMedian": 39.99,
+      "shipMedian": 9.76
      }
     ],
     "deals": [
@@ -1140,26 +1160,20 @@
    "insights": {
     "since": "2026-11-11",
     "sellers": {
-     "listings": 404,
-     "sellers": 300,
+     "listings": 405,
+     "sellers": 301,
      "top1": 0.03,
      "top3": 0.057,
      "top10": 0.111,
-     "one": 0.78
+     "one": 0.781
     },
     "sales": {
      "window": 30,
-     "sold": 46,
-     "closed": 57,
-     "rate": 0.807,
-     "days": 39,
+     "sold": 45,
+     "closed": 56,
+     "rate": 0.804,
+     "days": 40,
      "items": {
-      "boo-buckets-2026-03": {
-       "sold": 4,
-       "closed": 4,
-       "rate": 1.0,
-       "days": 49
-      },
       "boo-buckets-2026-04": {
        "sold": 10,
        "closed": 12,
@@ -1189,6 +1203,12 @@
        "closed": 4,
        "rate": 0.5,
        "days": 58
+      },
+      "boo-buckets-2026-03": {
+       "sold": 3,
+       "closed": 3,
+       "rate": 1.0,
+       "days": 49
       }
      }
     }
@@ -1203,8 +1223,8 @@
    "refresh": "daily",
    "currency": "USD",
    "source": "eBay US active listings (median asking price)",
-   "days": 45,
-   "lastUpdate": "2026-12-28"
+   "days": 46,
+   "lastUpdate": "2026-12-29"
   },
   "spongebob-onepiece-2026": {
    "fullSet": {
@@ -1656,6 +1676,16 @@
       "count": 40,
       "itemMedian": 74.3,
       "shipMedian": 9.0
+     },
+     {
+      "date": "2026-12-29",
+      "median": 83.28,
+      "p25": 76.98,
+      "p75": 94.75,
+      "low": 38.99,
+      "count": 38,
+      "itemMedian": 74.3,
+      "shipMedian": 9.0
      }
     ],
     "deals": [
@@ -1678,13 +1708,13 @@
       "image": "https://i.ebayimg.com/images/g/o2YAAeSwUDFqyLU6/s-l225.jpg"
      },
      {
-      "title": "2026 McDonald’s Spongebob Squarepants x One Piece HMT Promo Complete Set 1-15",
-      "price": 54.0,
-      "item": 45.0,
+      "title": "2026 McDonalds SpongeBob x One Piece Happy Meal Toys Complete set of 15 Collab",
+      "price": 58.87,
+      "item": 49.87,
       "ship": 9.0,
-      "url": "https://www.ebay.com/itm/168953303150?_skw=mcdonalds+spongebob+one+piece+complete+set&hash=item275666d06e:g:XQEAAeSwg8RrLF7J",
-      "below": 0.352,
-      "image": "https://i.ebayimg.com/images/g/XQEAAeSwg8RrLF7J/s-l225.jpg"
+      "url": "https://www.ebay.com/itm/377536502189?_skw=mcdonalds+spongebob+one+piece+complete+set&hash=item57e6edd9ad:g:ncUAAeSw13pqvoDl",
+      "below": 0.293,
+      "image": "https://i.ebayimg.com/images/g/ncUAAeSw13pqvoDl/s-l225.jpg"
      }
     ],
     "size": 15,
@@ -1693,48 +1723,70 @@
    "insights": {
     "since": "2026-11-11",
     "sellers": {
-     "listings": 1600,
-     "sellers": 992,
+     "listings": 1601,
+     "sellers": 988,
      "top1": 0.007,
      "top3": 0.021,
-     "top10": 0.06,
-     "one": 0.706
+     "top10": 0.061,
+     "one": 0.703
+    },
+    "auctions": {
+     "window": 30,
+     "sold": 6,
+     "items": {
+      "spongebob-onepiece-2026-01": {
+       "n": 2,
+       "median": 22.95
+      },
+      "spongebob-onepiece-2026-03": {
+       "n": 2,
+       "median": 20.3
+      },
+      "spongebob-onepiece-2026-04": {
+       "n": 1,
+       "median": 29.91
+      },
+      "spongebob-onepiece-2026-11": {
+       "n": 1,
+       "median": 29.58
+      }
+     }
     },
     "sales": {
      "window": 30,
-     "sold": 101,
-     "closed": 136,
-     "rate": 0.743,
+     "sold": 115,
+     "closed": 163,
+     "rate": 0.706,
      "days": 53,
      "items": {
       "spongebob-onepiece-2026-03": {
-       "sold": 7,
-       "closed": 7,
-       "rate": 1.0,
-       "days": 40
+       "sold": 9,
+       "closed": 10,
+       "rate": 0.9,
+       "days": 39
       },
       "spongebob-onepiece-2026-09": {
        "sold": 3,
-       "closed": 4,
-       "rate": 0.75,
+       "closed": 5,
+       "rate": 0.6,
        "days": 51
       },
       "spongebob-onepiece-2026-SET": {
-       "sold": 15,
-       "closed": 15,
+       "sold": 21,
+       "closed": 21,
        "rate": 1.0,
-       "days": 65
+       "days": 58
       },
       "spongebob-onepiece-2026-04": {
-       "sold": 3,
-       "closed": 5,
-       "rate": 0.6,
-       "days": 40
+       "sold": 5,
+       "closed": 8,
+       "rate": 0.625,
+       "days": 55
       },
       "spongebob-onepiece-2026-05": {
-       "sold": 10,
-       "closed": 12,
-       "rate": 0.833,
+       "sold": 11,
+       "closed": 13,
+       "rate": 0.846,
        "days": 84
       },
       "spongebob-onepiece-2026-06": {
@@ -1745,8 +1797,8 @@
       },
       "spongebob-onepiece-2026-07": {
        "sold": 9,
-       "closed": 13,
-       "rate": 0.692,
+       "closed": 14,
+       "rate": 0.643,
        "days": 57
       },
       "spongebob-onepiece-2026-10": {
@@ -1756,15 +1808,15 @@
        "days": 28
       },
       "spongebob-onepiece-2026-14": {
-       "sold": 9,
-       "closed": 13,
-       "rate": 0.692,
+       "sold": 11,
+       "closed": 15,
+       "rate": 0.733,
        "days": 86
       },
       "spongebob-onepiece-2026-15": {
        "sold": 5,
-       "closed": 7,
-       "rate": 0.714,
+       "closed": 10,
+       "rate": 0.5,
        "days": 65
       },
       "spongebob-onepiece-2026-01": {
@@ -1775,14 +1827,14 @@
       },
       "spongebob-onepiece-2026-08": {
        "sold": 4,
-       "closed": 7,
-       "rate": 0.571,
+       "closed": 9,
+       "rate": 0.444,
        "days": 40
       },
       "spongebob-onepiece-2026-11": {
        "sold": 1,
-       "closed": 4,
-       "rate": 0.25,
+       "closed": 5,
+       "rate": 0.2,
        "days": 73
       },
       "spongebob-onepiece-2026-12": {
@@ -1793,15 +1845,15 @@
       },
       "spongebob-onepiece-2026-02": {
        "sold": 7,
-       "closed": 11,
-       "rate": 0.636,
+       "closed": 14,
+       "rate": 0.5,
        "days": 55
       },
       "spongebob-onepiece-2026-13": {
-       "sold": 3,
-       "closed": 3,
+       "sold": 4,
+       "closed": 4,
        "rate": 1.0,
-       "days": 99
+       "days": 84
       }
      }
     }
@@ -1816,8 +1868,8 @@
    "refresh": "daily",
    "currency": "USD",
    "source": "eBay US active listings (median asking price)",
-   "days": 45,
-   "lastUpdate": "2026-12-28"
+   "days": 46,
+   "lastUpdate": "2026-12-29"
   },
   "pokemon-toys-2026": {
    "fullSet": {
@@ -2269,17 +2321,45 @@
       "count": 11,
       "itemMedian": 109.0,
       "shipMedian": 10.0
+     },
+     {
+      "date": "2026-12-29",
+      "median": 109.0,
+      "p25": 83.99,
+      "p75": 132.0,
+      "low": 49.0,
+      "count": 13,
+      "itemMedian": 100.0,
+      "shipMedian": 9.0
      }
     ],
     "deals": [
+     {
+      "title": "McDonald's 2026 Happy Meal POKÉMON TOY & BOX (no cards) Complete Set of 15",
+      "price": 49.0,
+      "item": 40.0,
+      "ship": 9.0,
+      "url": "https://www.ebay.com/itm/860273773634?_skw=mcdonalds+pokemon+2026+complete+set+15+toys&hash=itemc84c500c42:g:dUQAAeSwo1RrHM03",
+      "below": 0.55,
+      "image": "https://i.ebayimg.com/images/g/dUQAAeSwo1RrHM03/s-l225.jpg"
+     },
      {
       "title": "MCDONALD'S 2026 POKÉMON HAPPY MEAL TOYS - COMPLETE SET OF 15 .",
       "price": 71.99,
       "item": 65.0,
       "ship": 6.99,
       "url": "https://www.ebay.com/itm/128265178278?_skw=mcdonalds+pokemon+2026+complete+set+15+toys&hash=item1ddd334ca6:g:I00AAeSwoZlrKsD~",
-      "below": 0.346,
+      "below": 0.34,
       "image": "https://i.ebayimg.com/images/g/I00AAeSwoZlrKsD~/s-l225.jpg"
+     },
+     {
+      "title": "MCDONALD'S 2026 POKÉMON HAPPY MEAL TOYS - COMPLETE SET OF 15 . UNOPENED!! NEW",
+      "price": 73.98,
+      "item": 64.99,
+      "ship": 8.99,
+      "url": "https://www.ebay.com/itm/257922336433?_skw=mcdonalds+pokemon+2026+complete+set+15+toys&hash=item3c0d5e86b1:g:QVwAAeSwEmJrBKuE",
+      "below": 0.321,
+      "image": "https://i.ebayimg.com/images/g/QVwAAeSwEmJrBKuE/s-l225.jpg"
      }
     ],
     "size": 15,
@@ -2288,32 +2368,24 @@
    "insights": {
     "since": "2026-11-11",
     "sellers": {
-     "listings": 793,
-     "sellers": 453,
+     "listings": 791,
+     "sellers": 464,
      "top1": 0.016,
-     "top3": 0.043,
-     "top10": 0.106,
-     "one": 0.658
+     "top3": 0.042,
+     "top10": 0.104,
+     "one": 0.679
     },
     "auctions": {
      "window": 30,
      "sold": 98,
      "items": {
-      "pokemon-toys-2026-07": {
-       "n": 8,
-       "median": 9.68
-      },
-      "pokemon-toys-2026-09": {
-       "n": 8,
-       "median": 9.56
-      },
-      "pokemon-toys-2026-14": {
-       "n": 7,
-       "median": 8.87
-      },
       "pokemon-toys-2026-01": {
        "n": 13,
        "median": 9.95
+      },
+      "pokemon-toys-2026-07": {
+       "n": 8,
+       "median": 9.68
       },
       "pokemon-toys-2026-10": {
        "n": 9,
@@ -2339,6 +2411,10 @@
        "n": 5,
        "median": 7.22
       },
+      "pokemon-toys-2026-09": {
+       "n": 9,
+       "median": 7.5
+      },
       "pokemon-toys-2026-11": {
        "n": 7,
        "median": 9.38
@@ -2350,6 +2426,10 @@
       "pokemon-toys-2026-13": {
        "n": 4,
        "median": 10.5
+      },
+      "pokemon-toys-2026-14": {
+       "n": 6,
+       "median": 8.45
       },
       "pokemon-toys-2026-15": {
        "n": 8,
@@ -2363,76 +2443,58 @@
     },
     "sales": {
      "window": 30,
-     "sold": 1145,
-     "closed": 1183,
+     "sold": 1160,
+     "closed": 1198,
      "rate": 0.968,
      "days": 16,
      "items": {
-      "pokemon-toys-2026-09": {
-       "sold": 206,
-       "closed": 208,
-       "rate": 0.99,
-       "days": 24
-      },
-      "pokemon-toys-2026-13": {
-       "sold": 32,
-       "closed": 34,
-       "rate": 0.941,
-       "days": 14
-      },
-      "pokemon-toys-2026-01": {
-       "sold": 147,
-       "closed": 149,
-       "rate": 0.987,
-       "days": 20
-      },
-      "pokemon-toys-2026-02": {
-       "sold": 87,
-       "closed": 89,
-       "rate": 0.978,
-       "days": 17
-      },
-      "pokemon-toys-2026-03": {
-       "sold": 44,
-       "closed": 45,
-       "rate": 0.978,
-       "days": 14
-      },
-      "pokemon-toys-2026-04": {
-       "sold": 52,
-       "closed": 54,
-       "rate": 0.963,
-       "days": 13
-      },
-      "pokemon-toys-2026-05": {
-       "sold": 28,
-       "closed": 29,
-       "rate": 0.966,
-       "days": 12
-      },
-      "pokemon-toys-2026-07": {
-       "sold": 96,
-       "closed": 100,
-       "rate": 0.96,
-       "days": 15
-      },
       "pokemon-toys-2026-08": {
-       "sold": 66,
-       "closed": 71,
-       "rate": 0.93,
+       "sold": 65,
+       "closed": 70,
+       "rate": 0.929,
        "days": 28
       },
       "pokemon-toys-2026-10": {
-       "sold": 71,
-       "closed": 74,
-       "rate": 0.959,
+       "sold": 69,
+       "closed": 72,
+       "rate": 0.958,
+       "days": 22
+      },
+      "pokemon-toys-2026-07": {
+       "sold": 95,
+       "closed": 99,
+       "rate": 0.96,
+       "days": 17
+      },
+      "pokemon-toys-2026-01": {
+       "sold": 146,
+       "closed": 148,
+       "rate": 0.986,
        "days": 20
       },
-      "pokemon-toys-2026-14": {
-       "sold": 60,
-       "closed": 62,
-       "rate": 0.968,
-       "days": 18
+      "pokemon-toys-2026-02": {
+       "sold": 86,
+       "closed": 88,
+       "rate": 0.977,
+       "days": 17
+      },
+      "pokemon-toys-2026-03": {
+       "sold": 65,
+       "closed": 66,
+       "rate": 0.985,
+       "days": 14
+      },
+      "pokemon-toys-2026-04": {
+       "sold": 53,
+       "closed": 55,
+       "rate": 0.964,
+       "days": 13
+      },
+      "pokemon-toys-2026-05": {
+       "sold": 27,
+       "closed": 28,
+       "rate": 0.964,
+       "days": 12
       },
       "pokemon-toys-2026-06": {
        "sold": 66,
@@ -2441,16 +2503,34 @@
        "days": 14
       },
       "pokemon-toys-2026-11": {
-       "sold": 57,
-       "closed": 57,
+       "sold": 59,
+       "closed": 59,
        "rate": 1.0,
        "days": 9
       },
+      "pokemon-toys-2026-13": {
+       "sold": 28,
+       "closed": 30,
+       "rate": 0.933,
+       "days": 14
+      },
       "pokemon-toys-2026-12": {
-       "sold": 72,
-       "closed": 74,
-       "rate": 0.973,
-       "days": 25
+       "sold": 74,
+       "closed": 76,
+       "rate": 0.974,
+       "days": 21
+      },
+      "pokemon-toys-2026-09": {
+       "sold": 208,
+       "closed": 210,
+       "rate": 0.99,
+       "days": 23
+      },
+      "pokemon-toys-2026-14": {
+       "sold": 58,
+       "closed": 60,
+       "rate": 0.967,
+       "days": 20
       },
       "pokemon-toys-2026-SET": {
        "sold": 39,
@@ -2479,8 +2559,8 @@
    "refresh": "daily",
    "currency": "USD",
    "source": "eBay US active listings (median asking price)",
-   "days": 45,
-   "lastUpdate": "2026-12-28"
+   "days": 46,
+   "lastUpdate": "2026-12-29"
   },
   "hello-kitty-godzilla-2026": {
    "fullSet": {
@@ -3197,6 +3277,15 @@
      "image": "https://i.ebayimg.com/images/g/qmMAAeSw9IdrLdJc/s-l225.jpg"
     },
     {
+     "title": "DECIDUEYE 001/015 MCDONALD'S PROMOS 2026 NM",
+     "price": 1.99,
+     "item": 1.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/267884993055?_skw=Decidueye+mcdonalds+2026&hash=item3e5f309a1f:g:rO4AAeSwKfZrMyRq",
+     "below": 0.332,
+     "image": "https://i.ebayimg.com/images/g/rO4AAeSwKfZrMyRq/s-l225.jpg"
+    },
+    {
      "title": "Decidueye 001/015 Promo McDonald's Promos 2026 NM",
      "price": 1.99,
      "item": 1.99,
@@ -3204,15 +3293,6 @@
      "url": "https://www.ebay.com/itm/267869344363?_skw=Decidueye+mcdonalds+2026&hash=item3e5e41d26b:g:2p4AAeSwswhrG0J9",
      "below": 0.332,
      "image": "https://i.ebayimg.com/images/g/2p4AAeSwswhrG0J9/s-l225.jpg"
-    },
-    {
-     "title": "DECIDUEYE 001/015 McDonald's Promos 2026 P Pokemon TCG NM",
-     "price": 2.0,
-     "item": 2.0,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/138021445334?_skw=Decidueye+mcdonalds+2026&hash=item2022b81ed6:g:BBAAAeSwRzRrKKgE",
-     "below": 0.329,
-     "image": "https://i.ebayimg.com/images/g/BBAAAeSwRzRrKKgE/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-001.png",
@@ -3221,16 +3301,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 2.98,
-    "p25": 2.5,
+    "p25": 2.49,
     "p75": 3.25,
     "low": 1.89,
     "count": 171,
-    "total": 316,
-    "supply": 270,
+    "total": 318,
+    "supply": 272,
     "d1": 0.0,
-    "d30": -0.0214
+    "d30": -0.0177
    }
   },
   "pokemon-2026-002": {
@@ -3267,6 +3347,15 @@
      "image": "https://i.ebayimg.com/images/g/3HwAAeSwgfVrKdBy/s-l225.jpg"
     },
     {
+     "title": "CHANDELURE 002/015 PROMO MCDONALD'S PROMOS 2026 POKEMON HOLO NM/M",
+     "price": 1.79,
+     "item": 1.79,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/267884942510?_skw=Chandelure+mcdonalds+2026&hash=item3e5f2fd4ae:g:52cAAeSwOphrMwwB",
+     "below": 0.281,
+     "image": "https://i.ebayimg.com/images/g/52cAAeSwOphrMwwB/s-l225.jpg"
+    },
+    {
      "title": "Chandelure 002/015 Holo Promo McDonald's Promos 2026 NM",
      "price": 1.89,
      "item": 1.89,
@@ -3274,15 +3363,6 @@
      "url": "https://www.ebay.com/itm/407446493194?_skw=Chandelure+mcdonalds+2026&hash=item5eddb4180a:g:arsAAeSwdO5rKD7r",
      "below": 0.241,
      "image": "https://i.ebayimg.com/images/g/arsAAeSwdO5rKD7r/s-l225.jpg"
-    },
-    {
-     "title": "Pokémon TCG Chandelure 002/015 McDonald's 2026 Promo Holo Stage 2 150 HP Eng",
-     "price": 1.89,
-     "item": 1.89,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/820515258229?_skw=Chandelure+mcdonalds+2026&hash=itembf0a853f75:g:J98AAeSw-89rK1qs",
-     "below": 0.241,
-     "image": "https://i.ebayimg.com/images/g/J98AAeSw-89rK1qs/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-002.png",
@@ -3291,16 +3371,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 2.49,
-    "p25": 2.04,
-    "p75": 3.03,
+    "p25": 2.0,
+    "p75": 2.99,
     "low": 1.65,
-    "count": 173,
-    "total": 834,
-    "supply": 721,
+    "count": 176,
+    "total": 837,
+    "supply": 737,
     "d1": 0.0,
-    "d30": -0.1023
+    "d30": -0.0956
    }
   },
   "pokemon-2026-003": {
@@ -3310,21 +3390,12 @@
    "rarity": "Holo",
    "deals": [
     {
-     "title": "McDonald's Promos 2026 #003/015 Palafin",
-     "price": 1.55,
-     "item": 1.55,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/267880145357?_skw=Palafin+mcdonalds+2026&hash=item3e5ee6a1cd:g:uKoAAeSwhYVrK2sq",
-     "below": 0.38,
-     "image": "https://i.ebayimg.com/images/g/uKoAAeSwhYVrK2sq/s-l225.jpg"
-    },
-    {
      "title": "Palafin 003/015 McDonald's Promos 2026 Holofoil NM",
      "price": 1.69,
      "item": 1.69,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/377768756122?_skw=Palafin+mcdonalds+2026&hash=item57f4c5c39a:g:zY0AAeSwZsZrMSHL",
-     "below": 0.324,
+     "below": 0.321,
      "image": "https://i.ebayimg.com/images/g/zY0AAeSwZsZrMSHL/s-l225.jpg"
     },
     {
@@ -3333,7 +3404,7 @@
      "item": 1.75,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/366904096099?_skw=Palafin+mcdonalds+2026&hash=item556d303563:g:1wAAAeSwIuVrLkqw",
-     "below": 0.3,
+     "below": 0.297,
      "image": "https://i.ebayimg.com/images/g/1wAAAeSwIuVrLkqw/s-l225.jpg"
     },
     {
@@ -3342,7 +3413,7 @@
      "item": 1.79,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/227664966357?_skw=Palafin+mcdonalds+2026&hash=item3501e3b2d5:g:yVAAAeSwzDNrIsPU",
-     "below": 0.284,
+     "below": 0.281,
      "image": "https://i.ebayimg.com/images/g/yVAAAeSwzDNrIsPU/s-l225.jpg"
     },
     {
@@ -3351,8 +3422,17 @@
      "item": 0.99,
      "ship": 0.99,
      "url": "https://www.ebay.com/itm/377761646325?_skw=Palafin+mcdonalds+2026&hash=item57f45946f5:g:AkoAAeSwz1drLUYn",
-     "below": 0.208,
+     "below": 0.205,
      "image": "https://i.ebayimg.com/images/g/AkoAAeSwz1drLUYn/s-l225.jpg"
+    },
+    {
+     "title": "Palafin 003/015 McDonald's Promos 2026 Promo, Holo",
+     "price": 1.98,
+     "item": 0.99,
+     "ship": 0.99,
+     "url": "https://www.ebay.com/itm/920299152815?_skw=Palafin+mcdonalds+2026&hash=itemd6461aa5af:g:U5gAAeSwK0ZrMbU7",
+     "below": 0.205,
+     "image": "https://i.ebayimg.com/images/g/U5gAAeSwK0ZrMbU7/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-003.png",
@@ -3361,16 +3441,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 2.5,
-    "p25": 2.11,
-    "p75": 3.06,
-    "low": 1.55,
-    "count": 172,
-    "total": 648,
-    "supply": 557,
-    "d1": 0.0,
-    "d30": -0.1032
+    "date": "2026-12-29",
+    "median": 2.49,
+    "p25": 2.06,
+    "p75": 3.05,
+    "low": 1.69,
+    "count": 173,
+    "total": 649,
+    "supply": 561,
+    "d1": -0.004,
+    "d30": -0.101
    }
   },
   "pokemon-2026-004": {
@@ -3380,13 +3460,22 @@
    "rarity": "Holo",
    "deals": [
     {
-     "title": "Pikachu 004/015 McDonald's 2026 Promo Holo M26EN NM",
-     "price": 3.75,
-     "item": 3.75,
+     "title": "Pikachu 004/015 McDonald's 2026 Promo",
+     "price": 3.49,
+     "item": 3.49,
      "ship": 0.0,
-     "url": "https://www.ebay.com/itm/366904176737?_skw=Pikachu+mcdonalds+2026&hash=item556d317061:g:i-4AAeSwwGVrLlPm",
-     "below": 0.41,
-     "image": "https://i.ebayimg.com/images/g/i-4AAeSwwGVrLlPm/s-l225.jpg"
+     "url": "https://www.ebay.com/itm/920302318252?_skw=Pikachu+mcdonalds+2026&hash=itemd6464af2ac:g:zaUAAeSwbdtrMsSf",
+     "below": 0.45,
+     "image": "https://i.ebayimg.com/images/g/zaUAAeSwbdtrMsSf/s-l225.jpg"
+    },
+    {
+     "title": "2026 Pokémon McDonald’s Collection 2026 Pikachu 004/015 Promo NM",
+     "price": 4.2,
+     "item": 4.2,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/227682715974?_skw=Pikachu+mcdonalds+2026&hash=item3502f28946:g:YlwAAeSw0nBrMyox",
+     "below": 0.339,
+     "image": "https://i.ebayimg.com/images/g/YlwAAeSw0nBrMyox/s-l225.jpg"
     },
     {
      "title": "2026 Pokémon McDonald’s Collection 2026 Pikachu 004/015 Promo NM",
@@ -3394,17 +3483,17 @@
      "item": 4.3,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138008085313?_skw=Pikachu+mcdonalds+2026&hash=item2021ec4341:g:YxsAAeSwXkZrIB8u",
-     "below": 0.324,
+     "below": 0.323,
      "image": "https://i.ebayimg.com/images/g/YxsAAeSwXkZrIB8u/s-l225.jpg"
     },
     {
-     "title": "Pokémon Pikachu 004/015 McDonald's 2026 Holo Rare 70HP Lightning",
-     "price": 4.36,
-     "item": 3.0,
+     "title": "Pikachu - 2026 McDonalds Pokemon TCG Happy Meal - Holo Foil - 004/015 M26EN🔥🔥",
+     "price": 4.35,
+     "item": 2.99,
      "ship": 1.36,
-     "url": "https://www.ebay.com/itm/801091382919?_skw=Pikachu+mcdonalds+2026&hash=itemba84c46e87:g:vuMAAeSwW1ZrMfub",
-     "below": 0.314,
-     "image": "https://i.ebayimg.com/images/g/vuMAAeSwW1ZrMfub/s-l225.jpg"
+     "url": "https://www.ebay.com/itm/237180981065?_skw=Pikachu+mcdonalds+2026&hash=item3739168f49:g:NR0AAeSwbkxq9y14",
+     "below": 0.315,
+     "image": "https://i.ebayimg.com/images/g/NR0AAeSwbkxq9y14/s-l225.jpg"
     },
     {
      "title": "2026 McDonald’s Pokémon Company Pikachu 004/015 Holo M26EN Random Spark",
@@ -3412,17 +3501,8 @@
      "item": 3.0,
      "ship": 1.5,
      "url": "https://www.ebay.com/itm/128266793378?_skw=Pikachu+mcdonalds+2026&hash=item1ddd4bf1a2:g:2AgAAeSwiAJq9-CJ",
-     "below": 0.292,
+     "below": 0.291,
      "image": "https://i.ebayimg.com/images/g/2AgAAeSwiAJq9-CJ/s-l225.jpg"
-    },
-    {
-     "title": "Pikachu Holo Promo McDonald's Promos 2026 004/015 NM",
-     "price": 4.5,
-     "item": 4.5,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/267881672903?_skw=Pikachu+mcdonalds+2026&hash=item3e5efdf0c7:g:8AcAAeSwkJFrLahQ",
-     "below": 0.292,
-     "image": "https://i.ebayimg.com/images/g/8AcAAeSwkJFrLahQ/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-004.png",
@@ -3431,16 +3511,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 6.36,
-    "p25": 5.99,
+    "date": "2026-12-29",
+    "median": 6.35,
+    "p25": 5.85,
     "p75": 7.97,
-    "low": 3.75,
-    "count": 172,
-    "total": 1510,
-    "supply": 1299,
-    "d1": 0.0063,
-    "d30": -0.0874
+    "low": 3.49,
+    "count": 167,
+    "total": 1530,
+    "supply": 1278,
+    "d1": -0.0016,
+    "d30": -0.0806
    }
   },
   "pokemon-2026-005": {
@@ -3457,15 +3537,6 @@
      "url": "https://www.ebay.com/itm/820389584050?_skw=Mimikyu+mcdonalds+2026&hash=itembf03079cb2:g:3rUAAeSwovhrBIiK",
      "below": 0.527,
      "image": "https://i.ebayimg.com/images/g/3rUAAeSwovhrBIiK/s-l225.jpg"
-    },
-    {
-     "title": "The Pokémon Company Mimikyu Holo Promo McDonald's 2026 005/015 HP 70",
-     "price": 4.25,
-     "item": 2.75,
-     "ship": 1.5,
-     "url": "https://www.ebay.com/itm/377707333121?_skw=Mimikyu+mcdonalds+2026&hash=item57f11c8601:g:kbgAAeSw8ztrFH4S",
-     "below": 0.527,
-     "image": "https://i.ebayimg.com/images/g/kbgAAeSw8ztrFH4S/s-l225.jpg"
     },
     {
      "title": "DMG PROMO 2026 Mcdonald’s Mimikyu 005/015 HOLO M26EN Mcdonalds Happy Meal 🇨🇦",
@@ -3486,13 +3557,22 @@
      "image": "https://i.ebayimg.com/images/g/rmUAAeSwN85rAKN9/s-l225.jpg"
     },
     {
-     "title": "Pokémon TCG Mimikyu 005/015 M26EN Holo English 2026 McDonald’s Promo",
-     "price": 5.79,
-     "item": 5.79,
+     "title": "2026 Pokemon TCG McDonald's Promo Mimikyu NM 005/015 P-36",
+     "price": 5.95,
+     "item": 5.95,
      "ship": 0.0,
-     "url": "https://www.ebay.com/itm/377771883758?_skw=Mimikyu+mcdonalds+2026&hash=item57f4f57cee:g:dC8AAeSwyTlrMoOm",
-     "below": 0.356,
-     "image": "https://i.ebayimg.com/images/g/dC8AAeSwyTlrMoOm/s-l225.jpg"
+     "url": "https://www.ebay.com/itm/336966994396?_skw=Mimikyu+mcdonalds+2026&hash=item4e74cc49dc:g:wxYAAeSw5rRrMrbC",
+     "below": 0.338,
+     "image": "https://i.ebayimg.com/images/g/wxYAAeSw5rRrMrbC/s-l225.jpg"
+    },
+    {
+     "title": "Mimikyu Holo Promo McDonald's Promos 2026 005/015 NM",
+     "price": 5.99,
+     "item": 5.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/287740107116?_skw=Mimikyu+mcdonalds+2026&hash=item42fea5996c:g:UgMAAeSwEyNq~jyI",
+     "below": 0.334,
+     "image": "https://i.ebayimg.com/images/g/UgMAAeSwEyNq~jyI/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-005.png",
@@ -3501,16 +3581,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 8.99,
-    "p25": 7.44,
+    "p25": 7.49,
     "p75": 11.5,
     "low": 4.25,
-    "count": 177,
+    "count": 180,
     "total": 473,
-    "supply": 419,
-    "d1": 0.0589,
-    "d30": 0.2653
+    "supply": 426,
+    "d1": 0.0,
+    "d30": 0.2515
    }
   },
   "pokemon-2026-006": {
@@ -3520,22 +3600,13 @@
    "rarity": "Holo",
    "deals": [
     {
-     "title": "Lucario 006/015 Promo McDonald's Promos 2026 Pokemon Holo Near Mint",
+     "title": "Lucario McDonald's Promos 2026 6 Promo Holo Pokémon — English NM",
      "price": 1.99,
      "item": 1.99,
      "ship": 0.0,
-     "url": "https://www.ebay.com/itm/960203328928?_skw=Lucario+mcdonalds+2026&hash=itemdf90940da0:g:ooAAAeSweA9q-uxz",
-     "below": 0.431,
-     "image": "https://i.ebayimg.com/images/g/ooAAAeSweA9q-uxz/s-l225.jpg"
-    },
-    {
-     "title": "Lucario 006/015 Promo McDonald's Promos 2026 Holo Near Mint",
-     "price": 1.99,
-     "item": 1.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/960270644723?_skw=Lucario+mcdonalds+2026&hash=itemdf949735f3:g:Ie4AAeSw6-drEfi6",
-     "below": 0.431,
-     "image": "https://i.ebayimg.com/images/g/Ie4AAeSw6-drEfi6/s-l225.jpg"
+     "url": "https://www.ebay.com/itm/138037579713?_skw=Lucario+mcdonalds+2026&hash=item2023ae4fc1:g:jH0AAeSwv7JrMxHu",
+     "below": 0.458,
+     "image": "https://i.ebayimg.com/images/g/jH0AAeSwv7JrMxHu/s-l225.jpg"
     },
     {
      "title": "Lucario 006/015 McDonald’s 2026 Promo Confetti Holo M26EN NM",
@@ -3543,7 +3614,7 @@
      "item": 2.12,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/366904188430?_skw=Lucario+mcdonalds+2026&hash=item556d319e0e:g:-PEAAeSwvnFrLlYJ",
-     "below": 0.394,
+     "below": 0.422,
      "image": "https://i.ebayimg.com/images/g/-PEAAeSwvnFrLlYJ/s-l225.jpg"
     },
     {
@@ -3552,17 +3623,26 @@
      "item": 0.99,
      "ship": 1.25,
      "url": "https://www.ebay.com/itm/267880819642?_skw=Lucario+mcdonalds+2026&hash=item3e5ef0ebba:g:d2kAAeSw-C5rLF6x",
-     "below": 0.36,
+     "below": 0.39,
      "image": "https://i.ebayimg.com/images/g/d2kAAeSw-C5rLF6x/s-l225.jpg"
     },
     {
-     "title": "Lucario Holo Promo McDonald's Promos 2026 006/015 NM",
-     "price": 2.3,
-     "item": 2.3,
+     "title": "Lucario 006/015 McDonald's Promos 2026 HolofoilNM",
+     "price": 2.24,
+     "item": 2.24,
      "ship": 0.0,
-     "url": "https://www.ebay.com/itm/940196983781?_skw=Lucario+mcdonalds+2026&hash=itemdae81b73e5:g:SRMAAeSwL8prMGdY",
-     "below": 0.343,
-     "image": "https://i.ebayimg.com/images/g/SRMAAeSwL8prMGdY/s-l225.jpg"
+     "url": "https://www.ebay.com/itm/880172008777?_skw=Lucario+mcdonalds+2026&hash=itemccee570549:g:6WAAAeSwwFFrM0jy",
+     "below": 0.39,
+     "image": "https://i.ebayimg.com/images/g/6WAAAeSwwFFrM0jy/s-l225.jpg"
+    },
+    {
+     "title": "Lucario 006/015 McDonald's Promos 2026 HolofoilLP",
+     "price": 2.24,
+     "item": 2.24,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/880244785619?_skw=Lucario+mcdonalds+2026&hash=itemccf2ad81d3:g:rgIAAeSwL4JrM0ru",
+     "below": 0.39,
+     "image": "https://i.ebayimg.com/images/g/rgIAAeSwL4JrM0ru/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-006.png",
@@ -3571,16 +3651,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 3.5,
+    "date": "2026-12-29",
+    "median": 3.67,
     "p25": 3.0,
-    "p75": 4.25,
+    "p75": 4.36,
     "low": 1.99,
     "count": 177,
-    "total": 748,
-    "supply": 662,
-    "d1": -0.0278,
-    "d30": -0.1016
+    "total": 741,
+    "supply": 656,
+    "d1": 0.0486,
+    "d30": -0.0447
    }
   },
   "pokemon-2026-007": {
@@ -3590,12 +3670,21 @@
    "rarity": null,
    "deals": [
     {
+     "title": "Hawlucha Promo McDonald's Promos 2026 007/015 LP",
+     "price": 1.99,
+     "item": 1.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/287747755452?_skw=Hawlucha+mcdonalds+2026&hash=item42ff1a4dbc:g:VE8AAeSwhlFrAjat",
+     "below": 0.397,
+     "image": "https://i.ebayimg.com/images/g/VE8AAeSwhlFrAjat/s-l225.jpg"
+    },
+    {
      "title": "Hawlucha #007/015 P McDonald's Promos 2026 2026 Pokemon NM",
      "price": 2.0,
      "item": 2.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/307343836011?_skw=Hawlucha+mcdonalds+2026&hash=item478f1ec36b:g:JssAAeSwfgJrJtAe",
-     "below": 0.396,
+     "below": 0.394,
      "image": "https://i.ebayimg.com/images/g/JssAAeSwfgJrJtAe/s-l225.jpg"
     },
     {
@@ -3604,7 +3693,7 @@
      "item": 2.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138021444094?_skw=Hawlucha+mcdonalds+2026&hash=item2022b819fe:g:1QoAAeSwZzxrKKe9",
-     "below": 0.396,
+     "below": 0.394,
      "image": "https://i.ebayimg.com/images/g/1QoAAeSwZzxrKKe9/s-l225.jpg"
     },
     {
@@ -3613,7 +3702,7 @@
      "item": 2.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138021444095?_skw=Hawlucha+mcdonalds+2026&hash=item2022b819ff:g:nXYAAeSwxbdrKKe-",
-     "below": 0.396,
+     "below": 0.394,
      "image": "https://i.ebayimg.com/images/g/nXYAAeSwxbdrKKe-/s-l225.jpg"
     },
     {
@@ -3622,17 +3711,8 @@
      "item": 2.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138021444096?_skw=Hawlucha+mcdonalds+2026&hash=item2022b81a00:g:2cAAAeSwneFrKKe9",
-     "below": 0.396,
+     "below": 0.394,
      "image": "https://i.ebayimg.com/images/g/2cAAAeSwneFrKKe9/s-l225.jpg"
-    },
-    {
-     "title": "HAWLUCHA - McDonald's Promo 007/015 M26 EN 2026 - Happy Meal Non-Holo - Pokémon",
-     "price": 2.25,
-     "item": 1.25,
-     "ship": 1.0,
-     "url": "https://www.ebay.com/itm/801034183894?_skw=Hawlucha+mcdonalds+2026&hash=itemba815ba4d6:g:Dr0AAeSwWLBrHQgr",
-     "below": 0.32,
-     "image": "https://i.ebayimg.com/images/g/Dr0AAeSwWLBrHQgr/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-007.png",
@@ -3641,16 +3721,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 3.31,
-    "p25": 2.83,
+    "date": "2026-12-29",
+    "median": 3.3,
+    "p25": 2.8,
     "p75": 3.99,
-    "low": 2.0,
-    "count": 165,
-    "total": 278,
-    "supply": 229,
-    "d1": 0.0312,
-    "d30": -0.0058
+    "low": 1.99,
+    "count": 168,
+    "total": 279,
+    "supply": 234,
+    "d1": -0.003,
+    "d30": -0.008
    }
   },
   "pokemon-2026-008": {
@@ -3660,6 +3740,15 @@
    "rarity": "Holo",
    "deals": [
     {
+     "title": "TYRANITAR - McDonald's Holo Foil Promo 008/015 M26 EN 2026 Happy Meal Pokémon #6",
+     "price": 1.25,
+     "item": 1.25,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/147748540087?_skw=Tyranitar+mcdonalds+2026&hash=item22667fceb7:g:8PEAAeSw4oBrM65a",
+     "below": 0.642,
+     "image": "https://i.ebayimg.com/images/g/8PEAAeSw4oBrM65a/s-l225.jpg"
+    },
+    {
      "title": "Tyranitar 008/015 M26: 2026 McDonald's PROMO Card Near Mint RARE",
      "price": 1.99,
      "item": 1.99,
@@ -3667,6 +3756,14 @@
      "url": "https://www.ebay.com/itm/840247345710?_skw=Tyranitar+mcdonalds+2026&hash=itemc3a2a5022e:g:TA0AAeSw1LRrLUsD",
      "below": 0.43,
      "image": "https://i.ebayimg.com/images/g/TA0AAeSw1LRrLUsD/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's Promos 2026 #008/015 Tyranitar Holo",
+     "price": 2.0,
+     "item": 2.0,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/267860763544?_skw=Tyranitar+mcdonalds+2026&hash=item3e5dbee398:i:267860763544",
+     "below": 0.427
     },
     {
      "title": "Tyranitar 008/015 Promo McDonald's Promos 2026 Pokemon Holo Near Mint",
@@ -3678,14 +3775,6 @@
      "image": "https://i.ebayimg.com/images/g/qCUAAeSwWMBrMOY0/s-l225.jpg"
     },
     {
-     "title": "McDonald's Promos 2026 #008/015 Tyranitar Holo",
-     "price": 2.0,
-     "item": 2.0,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/267860763544?_skw=Tyranitar+mcdonalds+2026&hash=item3e5dbee398:i:267860763544",
-     "below": 0.427
-    },
-    {
      "title": "McDonald's Promos 2026 #008/015 Tyranitar",
      "price": 2.1,
      "item": 1.1,
@@ -3693,15 +3782,6 @@
      "url": "https://www.ebay.com/itm/840250532467?_skw=Tyranitar+mcdonalds+2026&hash=itemc3a2d5a273:g:D78AAeSwPM9rLyx2",
      "below": 0.398,
      "image": "https://i.ebayimg.com/images/g/D78AAeSwPM9rLyx2/s-l225.jpg"
-    },
-    {
-     "title": "Tyranitar 008/015 McDonald's Promo 2026 Holo NM Pokemon",
-     "price": 2.15,
-     "item": 2.15,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/801079266052?_skw=Tyranitar+mcdonalds+2026&hash=itemba840b8b04:g:9ncAAeSwPbVrLUS6",
-     "below": 0.384,
-     "image": "https://i.ebayimg.com/images/g/9ncAAeSwPbVrLUS6/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-008.png",
@@ -3710,16 +3790,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 3.49,
-    "p25": 2.99,
-    "p75": 4.75,
-    "low": 1.99,
-    "count": 183,
-    "total": 682,
-    "supply": 624,
+    "p25": 2.83,
+    "p75": 4.39,
+    "low": 1.25,
+    "count": 182,
+    "total": 678,
+    "supply": 617,
     "d1": 0.0,
-    "d30": -0.0764
+    "d30": -0.0687
    }
   },
   "pokemon-2026-009": {
@@ -3734,7 +3814,7 @@
      "item": 1.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/267881672894?_skw=Absol+mcdonalds+2026&hash=item3e5efdf0be:g:7ToAAeSwkUhrLahQ",
-     "below": 0.411,
+     "below": 0.42,
      "image": "https://i.ebayimg.com/images/g/7ToAAeSwkUhrLahQ/s-l225.jpg"
     },
     {
@@ -3743,7 +3823,7 @@
      "item": 2.19,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/336922972265?_skw=Absol+mcdonalds+2026&hash=item4e722c9069:g:3UUAAeSwnbBrClAR",
-     "below": 0.352,
+     "below": 0.362,
      "image": "https://i.ebayimg.com/images/g/3UUAAeSwnbBrClAR/s-l225.jpg"
     },
     {
@@ -3752,7 +3832,7 @@
      "item": 1.25,
      "ship": 0.99,
      "url": "https://www.ebay.com/itm/307302209120?_skw=Absol+mcdonalds+2026&hash=item478ca39660:g:XQ4AAeSwLjJrB6el",
-     "below": 0.337,
+     "below": 0.347,
      "image": "https://i.ebayimg.com/images/g/XQ4AAeSwLjJrB6el/s-l225.jpg"
     },
     {
@@ -3761,7 +3841,7 @@
      "item": 1.25,
      "ship": 1.0,
      "url": "https://www.ebay.com/itm/257895240087?_skw=Absol+mcdonalds+2026&hash=item3c0bc11197:g:ICkAAeSw0dxrHQqS",
-     "below": 0.334,
+     "below": 0.344,
      "image": "https://i.ebayimg.com/images/g/ICkAAeSw0dxrHQqS/s-l225.jpg"
     },
     {
@@ -3770,7 +3850,7 @@
      "item": 2.25,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/147690054066?_skw=Absol+mcdonalds+2026&hash=item22630361b2:g:7MoAAeSwr9ZrAKO0",
-     "below": 0.334,
+     "below": 0.344,
      "image": "https://i.ebayimg.com/images/g/7MoAAeSwr9ZrAKO0/s-l225.jpg"
     }
    ],
@@ -3780,16 +3860,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 3.38,
-    "p25": 2.96,
-    "p75": 4.23,
+    "date": "2026-12-29",
+    "median": 3.43,
+    "p25": 2.95,
+    "p75": 4.31,
     "low": 1.99,
-    "count": 154,
-    "total": 234,
-    "supply": 180,
-    "d1": 0.003,
-    "d30": -0.0169
+    "count": 156,
+    "total": 238,
+    "supply": 186,
+    "d1": 0.0148,
+    "d30": 0.0016
    }
   },
   "pokemon-2026-010": {
@@ -3798,15 +3878,6 @@
    "number": "010",
    "rarity": null,
    "deals": [
-    {
-     "title": "ZOROARK McDonald's Promo 010/015 M26 EN 2026 Happy Meal Reg Non-Holo Pokémon NM",
-     "price": 1.99,
-     "item": 1.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/960345705434?_skw=Zoroark+mcdonalds+2026&hash=itemdf99108bda:g:SZ0AAeSw4SVrLLvt",
-     "below": 0.388,
-     "image": "https://i.ebayimg.com/images/g/SZ0AAeSw4SVrLLvt/s-l225.jpg"
-    },
     {
      "title": "Zoroark 010/015 Promo - McDonald's Promos 2026 - PTCG - LP",
      "price": 1.99,
@@ -3827,20 +3898,29 @@
     },
     {
      "title": "PROMO 2026 Mcdonald’s Zoroark 010/015 Non-Holo M26EN Mcdonalds Happy Meal NM🇨🇦",
-     "price": 2.05,
-     "item": 2.05,
+     "price": 2.06,
+     "item": 2.06,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/307354274924?_skw=Zoroark+mcdonalds+2026&hash=item478fbe0c6c:g:Ae8AAeSwbdtrMCRU",
-     "below": 0.369,
+     "below": 0.366,
      "image": "https://i.ebayimg.com/images/g/Ae8AAeSwbdtrMCRU/s-l225.jpg"
     },
     {
+     "title": "Zoroark McDonald's Collection 2026 010/015 Normal EN MP",
+     "price": 2.12,
+     "item": 2.12,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/168950634383?_skw=Zoroark+mcdonalds+2026&hash=item27563e178f:g:ahYAAeSwZ9prMGxh",
+     "below": 0.348,
+     "image": "https://i.ebayimg.com/images/g/ahYAAeSwZ9prMGxh/s-l225.jpg"
+    },
+    {
      "title": "Zoroark McDonald's Promos 2026 - 010/015 NM",
-     "price": 2.09,
-     "item": 2.09,
+     "price": 2.19,
+     "item": 2.19,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138033166419?_skw=Zoroark+mcdonalds+2026&hash=item20236af853:g:7wMAAeSwffBrMEqJ",
-     "below": 0.357,
+     "below": 0.326,
      "image": "https://i.ebayimg.com/images/g/7wMAAeSwffBrMEqJ/s-l225.jpg"
     }
    ],
@@ -3850,16 +3930,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 3.25,
     "p25": 2.49,
-    "p75": 3.86,
+    "p75": 3.84,
     "low": 1.99,
-    "count": 171,
-    "total": 309,
-    "supply": 264,
-    "d1": -0.0031,
-    "d30": -0.0211
+    "count": 170,
+    "total": 308,
+    "supply": 262,
+    "d1": 0.0,
+    "d30": -0.02
    }
   },
   "pokemon-2026-011": {
@@ -3874,17 +3954,8 @@
      "item": 1.7,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/307354278678?_skw=Metagross+mcdonalds+2026&hash=item478fbe1b16:g:3gAAAeSwWH5rMCUD",
-     "below": 0.437,
+     "below": 0.435,
      "image": "https://i.ebayimg.com/images/g/3gAAAeSwWH5rMCUD/s-l225.jpg"
-    },
-    {
-     "title": "Metagross Promo McDonald's Promos 2026 011/015 NM",
-     "price": 1.79,
-     "item": 1.79,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/920296337732?_skw=Metagross+mcdonalds+2026&hash=itemd645efb144:g:bXgAAeSwFIdrMHE~",
-     "below": 0.407,
-     "image": "https://i.ebayimg.com/images/g/bXgAAeSwFIdrMHE~/s-l225.jpg"
     },
     {
      "title": "Metagross 011/015 Promo McDonald's Promos 2026 NM",
@@ -3892,7 +3963,7 @@
      "item": 1.89,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/407446493176?_skw=Metagross+mcdonalds+2026&hash=item5eddb417f8:g:Z5YAAeSwghhrKD7r",
-     "below": 0.374,
+     "below": 0.372,
      "image": "https://i.ebayimg.com/images/g/Z5YAAeSwghhrKD7r/s-l225.jpg"
     },
     {
@@ -3901,7 +3972,7 @@
      "item": 1.95,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/801031144557?_skw=Metagross+mcdonalds+2026&hash=itemba812d446d:g:xQgAAeSwCyxrG~-K",
-     "below": 0.354,
+     "below": 0.352,
      "image": "https://i.ebayimg.com/images/g/xQgAAeSwCyxrG~-K/s-l225.jpg"
     },
     {
@@ -3910,8 +3981,17 @@
      "item": 1.97,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138021266190?_skw=Metagross+mcdonalds+2026&hash=item2022b5630e:g:QFMAAeSwjX5rKJJV",
-     "below": 0.348,
+     "below": 0.346,
      "image": "https://i.ebayimg.com/images/g/QFMAAeSwjX5rKJJV/s-l225.jpg"
+    },
+    {
+     "title": "Metagross Promo McDonald's Promos 2026 011/015 NM",
+     "price": 1.99,
+     "item": 1.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/801089351167?_skw=Metagross+mcdonalds+2026&hash=itemba84a56dff:g:bx8AAeSw1PprMUpz",
+     "below": 0.339,
+     "image": "https://i.ebayimg.com/images/g/bx8AAeSw1PprMUpz/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-011.png",
@@ -3920,16 +4000,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 3.02,
-    "p25": 2.63,
-    "p75": 3.59,
+    "date": "2026-12-29",
+    "median": 3.01,
+    "p25": 2.61,
+    "p75": 3.57,
     "low": 1.7,
     "count": 168,
-    "total": 325,
-    "supply": 273,
-    "d1": 0.01,
-    "d30": -0.0378
+    "total": 322,
+    "supply": 270,
+    "d1": -0.0033,
+    "d30": -0.0356
    }
   },
   "pokemon-2026-012": {
@@ -3939,12 +4019,30 @@
    "rarity": "Holo",
    "deals": [
     {
+     "title": "The Pokémon Company Jirachi 012/015 McDonald's 2026 Promo Holo 80 HP English",
+     "price": 3.1,
+     "item": 2.0,
+     "ship": 1.1,
+     "url": "https://www.ebay.com/itm/128274496427?_skw=Jirachi+mcdonalds+2026&hash=item1dddc17bab:g:p6AAAeSwcn9rMrOq",
+     "below": 0.316,
+     "image": "https://i.ebayimg.com/images/g/p6AAAeSwcn9rMrOq/s-l225.jpg"
+    },
+    {
+     "title": "Jirachi Holo Promo McDonald's Promos 2026 012/015 NM",
+     "price": 3.17,
+     "item": 3.17,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/287786118688?_skw=Jirachi+mcdonalds+2026&hash=item430163ae20:g:RgQAAeSw0AZrF1iW",
+     "below": 0.3,
+     "image": "https://i.ebayimg.com/images/g/RgQAAeSw0AZrF1iW/s-l225.jpg"
+    },
+    {
      "title": "Jirachi 012/015 McDonald's Promos 2026 Promo, Holo",
      "price": 3.28,
      "item": 2.29,
      "ship": 0.99,
      "url": "https://www.ebay.com/itm/920299152810?_skw=Jirachi+mcdonalds+2026&hash=itemd6461aa5aa:g:g0EAAeSwQw1rMbU7",
-     "below": 0.309,
+     "below": 0.276,
      "image": "https://i.ebayimg.com/images/g/g0EAAeSwQw1rMbU7/s-l225.jpg"
     },
     {
@@ -3953,7 +4051,7 @@
      "item": 3.45,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/307354284348?_skw=Jirachi+mcdonalds+2026&hash=item478fbe313c:g:GR0AAeSwx3hrMCfp",
-     "below": 0.274,
+     "below": 0.238,
      "image": "https://i.ebayimg.com/images/g/GR0AAeSwx3hrMCfp/s-l225.jpg"
     },
     {
@@ -3962,26 +4060,8 @@
      "item": 3.49,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/257918454762?_skw=Jirachi+mcdonalds+2026&hash=item3c0d234bea:g:KAEAAeSwS81rMCYY",
-     "below": 0.265,
+     "below": 0.23,
      "image": "https://i.ebayimg.com/images/g/KAEAAeSwS81rMCYY/s-l225.jpg"
-    },
-    {
-     "title": "Jirachi 012/015 Promo McDonald's Promos 2026 Pokemon Holo Near Mint",
-     "price": 3.59,
-     "item": 2.49,
-     "ship": 1.1,
-     "url": "https://www.ebay.com/itm/920281339798?_skw=Jirachi+mcdonalds+2026&hash=itemd6450ad796:g:CIcAAeSwng1rKgaq",
-     "below": 0.244,
-     "image": "https://i.ebayimg.com/images/g/CIcAAeSwng1rKgaq/s-l225.jpg"
-    },
-    {
-     "title": "The Pokémon Company Pokémon TCG Jirachi 012/015 McDonald's 2026 Holo Promo EN",
-     "price": 3.59,
-     "item": 3.59,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/147729344235?_skw=Jirachi+mcdonalds+2026&hash=item22655ae6eb:g:eaUAAeSwxMNrIBhu",
-     "below": 0.244,
-     "image": "https://i.ebayimg.com/images/g/eaUAAeSwxMNrIBhu/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-012.png",
@@ -3990,16 +4070,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 4.75,
-    "p25": 4.18,
-    "p75": 5.24,
-    "low": 3.28,
-    "count": 186,
-    "total": 690,
-    "supply": 642,
-    "d1": -0.0084,
-    "d30": -0.0411
+    "date": "2026-12-29",
+    "median": 4.53,
+    "p25": 4.0,
+    "p75": 5.09,
+    "low": 3.1,
+    "count": 184,
+    "total": 694,
+    "supply": 638,
+    "d1": -0.0463,
+    "d30": -0.0803
    }
   },
   "pokemon-2026-013": {
@@ -4027,15 +4107,6 @@
      "image": "https://i.ebayimg.com/images/g/5PgAAeSwI6FrKfpv/s-l225.jpg"
     },
     {
-     "title": "Eevee 013/015 McDonald's 2026 Promo Holo Pokemon TCG 70 HP EN 2024",
-     "price": 2.99,
-     "item": 2.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/366908037558?_skw=Eevee+mcdonalds+2026&hash=item556d6c59b6:g:UuEAAeSwd9ZrLivC",
-     "below": 0.295,
-     "image": "https://i.ebayimg.com/images/g/UuEAAeSwd9ZrLivC/s-l225.jpg"
-    },
-    {
      "title": "2026 McDonald's Pokemon Promo Eevee 013/015 M26 EN Happy Meal TCG Card Near Mint",
      "price": 2.99,
      "item": 2.99,
@@ -4043,6 +4114,15 @@
      "url": "https://www.ebay.com/itm/366894811149?_skw=Eevee+mcdonalds+2026&hash=item556ca2880d:g:agwAAeSwMaRrJ9sT",
      "below": 0.295,
      "image": "https://i.ebayimg.com/images/g/agwAAeSwMaRrJ9sT/s-l225.jpg"
+    },
+    {
+     "title": "Eevee 013/015 McDonald's 2026 Promo Holo Pokemon TCG 70 HP EN 2024",
+     "price": 2.99,
+     "item": 2.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/366908037558?_skw=Eevee+mcdonalds+2026&hash=item556d6c59b6:g:UuEAAeSwd9ZrLivC",
+     "below": 0.295,
+     "image": "https://i.ebayimg.com/images/g/UuEAAeSwd9ZrLivC/s-l225.jpg"
     },
     {
      "title": "The Pokémon Company Eevee 013/015 McDonald's Collection 2026  English",
@@ -4060,16 +4140,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 4.24,
     "p25": 3.76,
-    "p75": 5.2,
+    "p75": 5.08,
     "low": 2.5,
     "count": 144,
-    "total": 316,
-    "supply": 228,
-    "d1": -0.0024,
-    "d30": -0.0457
+    "total": 319,
+    "supply": 230,
+    "d1": 0.0,
+    "d30": -0.0373
    }
   },
   "pokemon-2026-014": {
@@ -4086,15 +4166,6 @@
      "url": "https://www.ebay.com/itm/880145995528?_skw=Snorlax+mcdonalds+2026&hash=itemccecca1708:g:6FEAAeSwKehrA~GM",
      "below": 0.501,
      "image": "https://i.ebayimg.com/images/g/6FEAAeSwKehrA~GM/s-l225.jpg"
-    },
-    {
-     "title": "Snorlax Promo McDonald's Promos 2026 014/015 NM",
-     "price": 3.02,
-     "item": 3.02,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/801089352495?_skw=Snorlax+mcdonalds+2026&hash=itemba84a5732f:g:AtAAAeSwqIJrMUqN",
-     "below": 0.395,
-     "image": "https://i.ebayimg.com/images/g/AtAAAeSwqIJrMUqN/s-l225.jpg"
     },
     {
      "title": "McDonald's Promos 2026 #014/015 Snorlax",
@@ -4116,12 +4187,21 @@
     },
     {
      "title": "DMG PROMO 2026 Mcdonald’s Snorlax 014/015 Non-Holo M26EN Mcdonalds Happy Meal",
-     "price": 3.47,
-     "item": 3.47,
+     "price": 3.48,
+     "item": 3.48,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/307354282175?_skw=Snorlax+mcdonalds+2026&hash=item478fbe28bf:g:-gAAAeSwKFtrMCbX",
-     "below": 0.305,
+     "below": 0.303,
      "image": "https://i.ebayimg.com/images/g/-gAAAeSwKFtrMCbX/s-l225.jpg"
+    },
+    {
+     "title": "Snorlax 014/015 Promo McDonald's Promos 2026 Pokemon LP",
+     "price": 3.49,
+     "item": 3.49,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/137965967315?_skw=Snorlax+mcdonalds+2026&hash=item201f6997d3:g:qu8AAeSwfGZrCMuU",
+     "below": 0.301,
+     "image": "https://i.ebayimg.com/images/g/qu8AAeSwfGZrCMuU/s-l225.jpg"
     }
    ],
    "image": "assets/cards/pokemon-2026-014.png",
@@ -4130,16 +4210,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 4.99,
-    "p25": 4.25,
-    "p75": 6.79,
+    "p25": 4.49,
+    "p75": 6.69,
     "low": 2.49,
-    "count": 149,
-    "total": 208,
-    "supply": 155,
+    "count": 150,
+    "total": 211,
+    "supply": 158,
     "d1": 0.0,
-    "d30": -0.003
+    "d30": -0.0016
    }
   },
   "pokemon-2026-015": {
@@ -4150,12 +4230,21 @@
    "deals": [
     {
      "title": "WOOLOO 015/015 PROMO MCDONALD'S PROMOS 2026 POKEMON",
-     "price": 2.06,
+     "price": 2.12,
      "item": 0.7,
-     "ship": 1.36,
+     "ship": 1.42,
      "url": "https://www.ebay.com/itm/860156307584?_skw=Wooloo+mcdonalds+2026&hash=itemc8454fa880:g:wukAAeSwu9hq~hm~",
-     "below": 0.405,
+     "below": 0.393,
      "image": "https://i.ebayimg.com/images/g/wukAAeSwu9hq~hm~/s-l225.jpg"
+    },
+    {
+     "title": "Wooloo Pokemon McDonald's Promos 2026 2026 - (#015/015, Promo, Near Mint)",
+     "price": 2.19,
+     "item": 2.19,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/287815126701?_skw=Wooloo+mcdonalds+2026&hash=item43031e4ead:g:pEoAAeSwF49rLR~y",
+     "below": 0.372,
+     "image": "https://i.ebayimg.com/images/g/pEoAAeSwF49rLR~y/s-l225.jpg"
     },
     {
      "title": "Wooloo 015/015 Promo McDonald's Promos 2026 Pokemon Near Mint",
@@ -4163,7 +4252,7 @@
      "item": 2.2,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/287806424734?_skw=Wooloo+mcdonalds+2026&hash=item430299869e:g:YSQAAeSw2chrJjPD",
-     "below": 0.364,
+     "below": 0.37,
      "image": "https://i.ebayimg.com/images/g/YSQAAeSw2chrJjPD/s-l225.jpg"
     },
     {
@@ -4172,17 +4261,8 @@
      "item": 1.25,
      "ship": 1.0,
      "url": "https://www.ebay.com/itm/257895939610?_skw=Wooloo+mcdonalds+2026&hash=item3c0bcbbe1a:g:eL4AAeSw7NZrHZyO",
-     "below": 0.35,
+     "below": 0.355,
      "image": "https://i.ebayimg.com/images/g/eL4AAeSw7NZrHZyO/s-l225.jpg"
-    },
-    {
-     "title": "Wooloo 015/015 Promo McDonald's Promos 2026 Pokemon NM",
-     "price": 2.25,
-     "item": 2.25,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/880178278498?_skw=Wooloo+mcdonalds+2026&hash=itemcceeb6b062:g:GMgAAeSw~VprEwFT",
-     "below": 0.35,
-     "image": "https://i.ebayimg.com/images/g/GMgAAeSw~VprEwFT/s-l225.jpg"
     },
     {
      "title": "2026 Pokemon Wooloo 015/015 Promo McDonald's Promos 2026 NM",
@@ -4190,7 +4270,7 @@
      "item": 2.25,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/327523740350?_skw=Wooloo+mcdonalds+2026&hash=item4c41efaabe:g:pMUAAeSwX81rLJIR",
-     "below": 0.35,
+     "below": 0.355,
      "image": "https://i.ebayimg.com/images/g/pMUAAeSwX81rLJIR/s-l225.jpg"
     }
    ],
@@ -4200,16 +4280,16 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 3.46,
+    "date": "2026-12-29",
+    "median": 3.49,
     "p25": 3.0,
-    "p75": 4.36,
-    "low": 2.06,
-    "count": 160,
-    "total": 279,
-    "supply": 223,
-    "d1": 0.0029,
-    "d30": -0.0046
+    "p75": 4.42,
+    "low": 2.12,
+    "count": 157,
+    "total": 275,
+    "supply": 216,
+    "d1": 0.0087,
+    "d30": 0.0048
    }
   },
   "boo-buckets-2026-01": {
@@ -4226,6 +4306,15 @@
      "url": "https://www.ebay.com/itm/138000592800?_skw=mcdonalds+boo+bucket+Jafar&hash=item202179efa0:g:fH8AAeSwGENrGz4X",
      "below": 0.705,
      "image": "https://i.ebayimg.com/images/g/fH8AAeSwGENrGz4X/s-l225.jpg"
+    },
+    {
+     "title": "2026 McDonald’s Disney Villains Boo Buckets Aladdin Jafar",
+     "price": 9.04,
+     "item": 2.99,
+     "ship": 6.05,
+     "url": "https://www.ebay.com/itm/147652541735?_skw=mcdonalds+boo+bucket+Jafar&hash=item2260c6fd27:g:gJMAAeSw8M1q3z2g",
+     "below": 0.333,
+     "image": "https://i.ebayimg.com/images/g/gJMAAeSw8M1q3z2g/s-l225.jpg"
     },
     {
      "title": "Disney McDonald’s Happy Meal Boo Bucket Disney Villains JAFAR 2026 STICKERS ONLY",
@@ -4253,15 +4342,6 @@
      "url": "https://www.ebay.com/itm/227586622889?_skw=mcdonalds+boo+bucket+Jafar&hash=item34fd3845a9:g:4h8AAeSwcUtq4Yu~",
      "below": 0.266,
      "image": "https://i.ebayimg.com/images/g/4h8AAeSwcUtq4Yu~/s-l225.jpg"
-    },
-    {
-     "title": "2026 McDonald's Disney Boo Bucket Jafar",
-     "price": 10.0,
-     "item": 3.95,
-     "ship": 6.05,
-     "url": "https://www.ebay.com/itm/206766132312?_skw=mcdonalds+boo+bucket+Jafar&hash=item302438cc58:g:NmIAAeSwjMZrHfkN",
-     "below": 0.262,
-     "image": "https://i.ebayimg.com/images/g/NmIAAeSwjMZrHfkN/s-l225.jpg"
     }
    ],
    "image": "assets/toys/boo-buckets-2026-01.png",
@@ -4270,7 +4350,7 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 13.55,
     "p25": 11.47,
     "p75": 16.05,
@@ -4290,8 +4370,8 @@
     },
     "total": 175,
     "supply": 120,
-    "d1": 0.0112,
-    "d30": 0.0139
+    "d1": 0.0,
+    "d30": 0.014
    }
   },
   "boo-buckets-2026-02": {
@@ -4306,23 +4386,23 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 18.0,
-    "p25": 16.49,
-    "p75": 22.47,
-    "low": 15.26,
-    "count": 15,
+    "date": "2026-12-29",
+    "median": 18.98,
+    "p25": 16.94,
+    "p75": 22.95,
+    "low": 15.74,
+    "count": 16,
     "cond": {
      "other": {
-      "median": 18.0,
-      "low": 15.26,
-      "count": 15
+      "median": 18.98,
+      "low": 15.74,
+      "count": 16
      }
     },
-    "total": 55,
-    "supply": 15,
-    "d1": -0.039,
-    "d30": -0.0656
+    "total": 56,
+    "supply": 16,
+    "d1": 0.0544,
+    "d30": -0.0128
    }
   },
   "boo-buckets-2026-03": {
@@ -4383,10 +4463,10 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 16.85,
     "p25": 13.49,
-    "p75": 21.98,
+    "p75": 21.99,
     "low": 9.11,
     "count": 85,
     "cond": {
@@ -4399,7 +4479,7 @@
     "total": 120,
     "supply": 85,
     "d1": 0.0,
-    "d30": 0.0035
+    "d30": 0.0016
    }
   },
   "boo-buckets-2026-04": {
@@ -4432,7 +4512,7 @@
      "item": 7.0,
      "ship": 6.95,
      "url": "https://www.ebay.com/itm/287786629671?_skw=mcdonalds+boo+bucket+Cruella&hash=item43016b7a27:g:bz0AAeSwTqhrF37d",
-     "below": 0.263,
+     "below": 0.264,
      "image": "https://i.ebayimg.com/images/g/bz0AAeSwTqhrF37d/s-l225.jpg"
     }
    ],
@@ -4442,23 +4522,23 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 18.94,
+    "date": "2026-12-29",
+    "median": 18.95,
     "p25": 16.95,
     "p75": 21.97,
     "low": 13.01,
     "count": 37,
     "cond": {
      "other": {
-      "median": 18.94,
+      "median": 18.95,
       "low": 13.01,
       "count": 37
      }
     },
-    "total": 60,
+    "total": 59,
     "supply": 37,
-    "d1": 0.0,
-    "d30": -0.0113
+    "d1": 0.0005,
+    "d30": -0.0107
    }
   },
   "boo-buckets-2026-05": {
@@ -4473,8 +4553,17 @@
      "item": 9.07,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/920284184982?_skw=mcdonalds+boo+bucket+Maleficent&hash=itemd645364196:g:TJsAAeSwZ0NrKyKi",
-     "below": 0.456,
+     "below": 0.448,
      "image": "https://i.ebayimg.com/images/g/TJsAAeSwZ0NrKyKi/s-l225.jpg"
+    },
+    {
+     "title": "2026 McDonald's Disney Villains Maleficent Boo Bucket Halloween Green",
+     "price": 9.88,
+     "item": 2.99,
+     "ship": 6.89,
+     "url": "https://www.ebay.com/itm/147670975194?_skw=mcdonalds+boo+bucket+Maleficent&hash=item2261e042da:g:MncAAeSw9gtq754I",
+     "below": 0.399,
+     "image": "https://i.ebayimg.com/images/g/MncAAeSw9gtq754I/s-l225.jpg"
     },
     {
      "title": "2026 MCDONALDS HAPPY MEAL MALEFICENT BOO BUCKET PAIL and STICKERS",
@@ -4482,7 +4571,7 @@
      "item": 3.0,
      "ship": 6.89,
      "url": "https://www.ebay.com/itm/206651690803?_skw=mcdonalds+boo+bucket+Maleficent&hash=item301d668f33:g:81gAAeSwEydq3VsA",
-     "below": 0.406,
+     "below": 0.398,
      "image": "https://i.ebayimg.com/images/g/81gAAeSwEydq3VsA/s-l225.jpg"
     },
     {
@@ -4491,7 +4580,7 @@
      "item": 3.0,
      "ship": 6.89,
      "url": "https://www.ebay.com/itm/227582019716?_skw=mcdonalds+boo+bucket+Maleficent&hash=item34fcf20884:g:nRcAAeSw6glq3Rsd",
-     "below": 0.406,
+     "below": 0.398,
      "image": "https://i.ebayimg.com/images/g/nRcAAeSw6glq3Rsd/s-l225.jpg"
     },
     {
@@ -4500,17 +4589,8 @@
      "item": 3.25,
      "ship": 6.89,
      "url": "https://www.ebay.com/itm/800969814453?_skw=mcdonalds+boo+bucket+Maleficent&hash=itemba7d8571b5:g:A3QAAeSwm4FrCE2m",
-     "below": 0.391,
+     "below": 0.383,
      "image": "https://i.ebayimg.com/images/g/A3QAAeSwm4FrCE2m/s-l225.jpg"
-    },
-    {
-     "title": "2026 McDonald's Disney Villains Maleficent Boo Bucket Halloween Pail",
-     "price": 10.29,
-     "item": 3.4,
-     "ship": 6.89,
-     "url": "https://www.ebay.com/itm/840082515652?_skw=mcdonalds+boo+bucket+Maleficent&hash=itemc398d1e6c4:g:X3gAAeSw-Bxq55m1",
-     "below": 0.382,
-     "image": "https://i.ebayimg.com/images/g/X3gAAeSw-Bxq55m1/s-l225.jpg"
     }
    ],
    "image": "assets/toys/boo-buckets-2026-05.png",
@@ -4519,23 +4599,23 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 16.66,
+    "date": "2026-12-29",
+    "median": 16.43,
     "p25": 12.89,
     "p75": 21.88,
     "low": 9.07,
     "count": 130,
     "cond": {
      "other": {
-      "median": 16.66,
+      "median": 16.43,
       "low": 9.07,
       "count": 130
      }
     },
-    "total": 188,
+    "total": 187,
     "supply": 130,
-    "d1": 0.0,
-    "d30": 0.02
+    "d1": -0.0138,
+    "d30": 0.0044
    }
   },
   "spongebob-onepiece-2026-01": {
@@ -4573,21 +4653,21 @@
     },
     {
      "title": "McDonald’s Happy Meal Toy - SpongeBob Luffy - SpongeBob One Piece Collab - #1 US",
-     "price": 10.23,
+     "price": 10.47,
      "item": 3.99,
-     "ship": 6.24,
+     "ship": 6.48,
      "url": "https://www.ebay.com/itm/800668156014?_skw=mcdonalds+spongebob+one+piece+luffy&hash=itemba6b8a806e:g:zKkAAeSwZBRqqeO1",
-     "below": 0.256,
+     "below": 0.239,
      "image": "https://i.ebayimg.com/images/g/zKkAAeSwZBRqqeO1/s-l225.jpg"
     },
     {
-     "title": "Happy Meal SpongeBob SquarePants x One Piece SpongeBob x Luffy ",
-     "price": 10.24,
-     "item": 4.0,
-     "ship": 6.24,
-     "url": "https://www.ebay.com/itm/278414708065?_skw=mcdonalds+spongebob+one+piece+luffy&hash=item40d2cf4d61:g:dGIAAeSwnP1quV5N",
-     "below": 0.255,
-     "image": "https://i.ebayimg.com/images/g/dGIAAeSwnP1quV5N/s-l225.jpg"
+     "title": "2026 McDonald's SpongeBob x One Piece SpongeBob as Luffy Loose Figure Boat",
+     "price": 10.48,
+     "item": 4.49,
+     "ship": 5.99,
+     "url": "https://www.ebay.com/itm/366853318425?_skw=mcdonalds+spongebob+one+piece+luffy&hash=item556a296719:g:ciQAAeSwJZRrD5jK",
+     "below": 0.238,
+     "image": "https://i.ebayimg.com/images/g/ciQAAeSwJZRrD5jK/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-01.png",
@@ -4596,28 +4676,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 13.75,
-    "p25": 11.99,
+    "p25": 11.98,
     "p75": 16.23,
     "low": 8.79,
-    "count": 83,
+    "count": 81,
     "cond": {
      "other": {
-      "median": 13.89,
+      "median": 13.49,
       "low": 8.79,
-      "count": 69
+      "count": 67
      },
      "sealed": {
-      "median": 13.49,
-      "low": 10.64,
+      "median": 13.95,
+      "low": 10.88,
       "count": 14
      }
     },
-    "total": 696,
-    "supply": 289,
-    "d1": -0.0101,
-    "d30": -0.0056
+    "total": 694,
+    "supply": 281,
+    "d1": 0.0,
+    "d30": -0.005
    }
   },
   "spongebob-onepiece-2026-02": {
@@ -4632,25 +4712,25 @@
      "item": 1.95,
      "ship": 5.99,
      "url": "https://www.ebay.com/itm/327506988275?_skw=mcdonalds+spongebob+one+piece+gear+5+luffy&hash=item4c40f00cf3:g:lq4AAeSwIEBq84Tq",
-     "below": 0.504,
+     "below": 0.507,
      "image": "https://i.ebayimg.com/images/g/lq4AAeSwIEBq84Tq/s-l225.jpg"
     },
     {
      "title": "2026 McDonald's Happy Meal SpongeBob x One Piece Toy#09  Gear 5 Luffy Gear5",
-     "price": 9.0,
+     "price": 9.12,
      "item": 3.0,
-     "ship": 6.0,
+     "ship": 6.12,
      "url": "https://www.ebay.com/itm/147721378635?_skw=mcdonalds+spongebob+one+piece+gear+5+luffy&hash=item2264e15b4b:g:19kAAeSwZ69rGXJ5",
-     "below": 0.438,
+     "below": 0.434,
      "image": "https://i.ebayimg.com/images/g/19kAAeSwZ69rGXJ5/s-l225.jpg"
     },
     {
      "title": "McDonald's SpongeBob x One Piece Gear 5 Luffy Figure w/ Box #9 Plastic",
-     "price": 9.0,
+     "price": 9.12,
      "item": 3.0,
-     "ship": 6.0,
+     "ship": 6.12,
      "url": "https://www.ebay.com/itm/960204864298?_skw=mcdonalds+spongebob+one+piece+gear+5+luffy&hash=itemdf90ab7b2a:g:Y6gAAeSwTtlq-29u",
-     "below": 0.438,
+     "below": 0.434,
      "image": "https://i.ebayimg.com/images/g/Y6gAAeSwTtlq-29u/s-l225.jpg"
     },
     {
@@ -4659,16 +4739,16 @@
      "item": 5.0,
      "ship": 5.47,
      "url": "https://www.ebay.com/itm/147710384909?_skw=mcdonalds+spongebob+one+piece+gear+5+luffy&hash=item2264399b0d:g:6tgAAeSwE0BrEHf1",
-     "below": 0.346,
+     "below": 0.35,
      "image": "https://i.ebayimg.com/images/g/6tgAAeSwE0BrEHf1/s-l225.jpg"
     },
     {
      "title": "2026 McDonald's Happy Meal Toy SpongeBob x One Piece #9 SpongeBob x Gear 5 Luffy",
-     "price": 10.95,
+     "price": 11.07,
      "item": 4.95,
-     "ship": 6.0,
+     "ship": 6.12,
      "url": "https://www.ebay.com/itm/128106981048?_skw=mcdonalds+spongebob+one+piece+gear+5+luffy&hash=item1dd3c566b8:g:8WsAAeSw9g1qvRIM",
-     "below": 0.316,
+     "below": 0.313,
      "image": "https://i.ebayimg.com/images/g/8WsAAeSw9g1qvRIM/s-l225.jpg"
     }
    ],
@@ -4678,28 +4758,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 16.0,
-    "p25": 14.0,
-    "p75": 20.98,
+    "date": "2026-12-29",
+    "median": 16.12,
+    "p25": 14.12,
+    "p75": 20.97,
     "low": 7.94,
-    "count": 133,
+    "count": 136,
     "cond": {
      "other": {
-      "median": 16.0,
+      "median": 16.12,
       "low": 7.94,
-      "count": 120
+      "count": 121
      },
      "sealed": {
-      "median": 18.99,
+      "median": 19.11,
       "low": 10.47,
-      "count": 13
+      "count": 15
      }
     },
-    "total": 257,
-    "supply": 171,
-    "d1": 0.0,
-    "d30": -0.0115
+    "total": 255,
+    "supply": 173,
+    "d1": 0.0075,
+    "d30": -0.0029
    }
   },
   "spongebob-onepiece-2026-03": {
@@ -4713,17 +4793,17 @@
      "price": 8.0,
      "item": 8.0,
      "ship": 0.0,
-     "url": "https://www.ebay.com/itm/407448519009?_skw=mcdonalds+spongebob+one+piece+zoro&hash=item5eddd30161:g:4scAAeSw-Udq8hpE",
+     "url": "https://www.ebay.com/itm/407462320085?_skw=mcdonalds+spongebob+one+piece+zoro&hash=item5edea597d5:g:4scAAeSw-Udq8hpE",
      "below": 0.466,
      "image": "https://i.ebayimg.com/images/g/4scAAeSw-Udq8hpE/s-l225.jpg"
     },
     {
      "title": "Mcdonalds One Piece X SpongeBob Squarepants, Patrick x Zoro Happy Meal Toy",
-     "price": 9.3,
+     "price": 9.42,
      "item": 2.8,
-     "ship": 6.5,
+     "ship": 6.62,
      "url": "https://www.ebay.com/itm/287817236533?_skw=mcdonalds+spongebob+one+piece+zoro&hash=item43033e8035:g:ZNwAAeSwcGZqsBue",
-     "below": 0.379,
+     "below": 0.371,
      "image": "https://i.ebayimg.com/images/g/ZNwAAeSwcGZqsBue/s-l225.jpg"
     },
     {
@@ -4736,22 +4816,22 @@
      "image": "https://i.ebayimg.com/images/g/k4kAAeSwRZVq06fc/s-l225.jpg"
     },
     {
-     "title": "McDonald’s Happy Meal Toy - Patrick Zoro - SpongeBob One Piece Collab #4 US",
-     "price": 11.49,
+     "title": "McDonalds SpongeBob X One Piece Figure - Roronoa Zoro X Patrick (loose)",
+     "price": 11.61,
      "item": 4.99,
-     "ship": 6.5,
-     "url": "https://www.ebay.com/itm/800668167075?_skw=mcdonalds+spongebob+one+piece+zoro&hash=itemba6b8aaba3:g:N0sAAeSw6BlqqeVE",
-     "below": 0.233,
-     "image": "https://i.ebayimg.com/images/g/N0sAAeSw6BlqqeVE/s-l225.jpg"
+     "ship": 6.62,
+     "url": "https://www.ebay.com/itm/960201038700?_skw=mcdonalds+spongebob+one+piece+zoro&hash=itemdf90711b6c:g:AWsAAeSwHUNq-iZS",
+     "below": 0.225,
+     "image": "https://i.ebayimg.com/images/g/AWsAAeSwHUNq-iZS/s-l225.jpg"
     },
     {
-     "title": "McDonalds SpongeBob X One Piece Figure - Roronoa Zoro X Patrick (loose)",
-     "price": 11.49,
+     "title": "McDonald’s Happy Meal Toy - Patrick Zoro - SpongeBob One Piece Collab #4 US",
+     "price": 11.61,
      "item": 4.99,
-     "ship": 6.5,
-     "url": "https://www.ebay.com/itm/960201038700?_skw=mcdonalds+spongebob+one+piece+zoro&hash=itemdf90711b6c:g:AWsAAeSwHUNq-iZS",
-     "below": 0.233,
-     "image": "https://i.ebayimg.com/images/g/AWsAAeSwHUNq-iZS/s-l225.jpg"
+     "ship": 6.62,
+     "url": "https://www.ebay.com/itm/800668167075?_skw=mcdonalds+spongebob+one+piece+zoro&hash=itemba6b8aaba3:g:N0sAAeSw6BlqqeVE",
+     "below": 0.225,
+     "image": "https://i.ebayimg.com/images/g/N0sAAeSw6BlqqeVE/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-03.png",
@@ -4760,17 +4840,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 14.98,
-    "p25": 12.5,
-    "p75": 16.8,
+    "p25": 12.62,
+    "p75": 17.01,
     "low": 8.0,
-    "count": 110,
+    "count": 112,
     "cond": {
      "other": {
-      "median": 14.77,
+      "median": 14.89,
       "low": 8.0,
-      "count": 98
+      "count": 100
      },
      "sealed": {
       "median": 15.98,
@@ -4778,10 +4858,10 @@
       "count": 12
      }
     },
-    "total": 243,
-    "supply": 134,
-    "d1": -0.0073,
-    "d30": -0.0019
+    "total": 244,
+    "supply": 137,
+    "d1": 0.0,
+    "d30": -0.0018
    }
   },
   "spongebob-onepiece-2026-04": {
@@ -4796,7 +4876,7 @@
      "item": 9.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/237253750456?_skw=mcdonalds+spongebob+one+piece+nami&hash=item373d6ceeb8:g:Nb4AAeSwyzZqxSgD",
-     "below": 0.292,
+     "below": 0.305,
      "image": "https://i.ebayimg.com/images/g/Nb4AAeSwyzZqxSgD/s-l225.jpg"
     },
     {
@@ -4805,7 +4885,7 @@
      "item": 3.0,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/227580576378?_skw=mcdonalds+spongebob+one+piece+nami&hash=item34fcdc027a:g:hlsAAeSw5J9q26~R",
-     "below": 0.292,
+     "below": 0.305,
      "image": "https://i.ebayimg.com/images/g/hlsAAeSw5J9q26~R/s-l225.jpg"
     },
     {
@@ -4814,7 +4894,7 @@
      "item": 3.0,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/960204901336?_skw=mcdonalds+spongebob+one+piece+nami&hash=itemdf90ac0bd8:g:ebMAAeSwgs9q-3Hs",
-     "below": 0.292,
+     "below": 0.305,
      "image": "https://i.ebayimg.com/images/g/ebMAAeSwgs9q-3Hs/s-l225.jpg"
     },
     {
@@ -4823,7 +4903,7 @@
      "item": 10.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/960247545069?_skw=mcdonalds+spongebob+one+piece+nami&hash=itemdf9336bced:g:D30AAeSw~XdrChX5",
-     "below": 0.292,
+     "below": 0.304,
      "image": "https://i.ebayimg.com/images/g/D30AAeSw~XdrChX5/s-l225.jpg"
     },
     {
@@ -4832,7 +4912,7 @@
      "item": 10.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/820316042776?_skw=mcdonalds+spongebob+one+piece+nami&hash=itembefea57618:g:wT4AAeSw67hq63FP",
-     "below": 0.292,
+     "below": 0.304,
      "image": "https://i.ebayimg.com/images/g/wT4AAeSw67hq63FP/s-l225.jpg"
     }
    ],
@@ -4842,28 +4922,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 14.12,
+    "date": "2026-12-29",
+    "median": 14.37,
     "p25": 11.99,
     "p75": 16.61,
     "low": 9.99,
     "count": 118,
     "cond": {
-     "other": {
-      "median": 13.98,
-      "low": 9.99,
-      "count": 107
-     },
      "sealed": {
       "median": 15.88,
       "low": 9.99,
       "count": 11
+     },
+     "other": {
+      "median": 13.99,
+      "low": 9.99,
+      "count": 107
      }
     },
-    "total": 246,
+    "total": 245,
     "supply": 145,
-    "d1": -0.0174,
-    "d30": -0.0316
+    "d1": 0.0177,
+    "d30": -0.0135
    }
   },
   "spongebob-onepiece-2026-05": {
@@ -4878,7 +4958,7 @@
      "item": 3.74,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/137917013513?_skw=mcdonalds+spongebob+one+piece+sanji&hash=item201c7e9e09:g:qjwAAeSweBFq8kGJ",
-     "below": 0.285,
+     "below": 0.288,
      "image": "https://i.ebayimg.com/images/g/qjwAAeSweBFq8kGJ/s-l225.jpg"
     },
     {
@@ -4887,7 +4967,7 @@
      "item": 1.99,
      "ship": 8.99,
      "url": "https://www.ebay.com/itm/407323684267?_skw=mcdonalds+spongebob+one+piece+sanji&hash=item5ed6622dab:g:gMMAAeSwYNlq4sWS",
-     "below": 0.268,
+     "below": 0.272,
      "image": "https://i.ebayimg.com/images/g/gMMAAeSwYNlq4sWS/s-l225.jpg"
     },
     {
@@ -4896,7 +4976,7 @@
      "item": 3.99,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/307241498829?_skw=mcdonalds+spongebob+one+piece+sanji&hash=item47890538cd:g:SagAAeSwYAhq1~LE",
-     "below": 0.268,
+     "below": 0.272,
      "image": "https://i.ebayimg.com/images/g/SagAAeSwYAhq1~LE/s-l225.jpg"
     },
     {
@@ -4905,7 +4985,7 @@
      "item": 5.0,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/147729948288?_skw=mcdonalds+spongebob+one+piece+sanji&hash=item2265641e80:g:TqAAAeSwJFVrIKqT",
-     "below": 0.267,
+     "below": 0.271,
      "image": "https://i.ebayimg.com/images/g/TqAAAeSwJFVrIKqT/s-l225.jpg"
     },
     {
@@ -4914,7 +4994,7 @@
      "item": 11.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/318904809343?_skw=mcdonalds+spongebob+one+piece+sanji&hash=item4a4035377f:g:NToAAeSw~vVqssiQ",
-     "below": 0.267,
+     "below": 0.271,
      "image": "https://i.ebayimg.com/images/g/NToAAeSw~vVqssiQ/s-l225.jpg"
     }
    ],
@@ -4924,12 +5004,12 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.0,
-    "p25": 12.99,
-    "p75": 17.49,
+    "date": "2026-12-29",
+    "median": 15.08,
+    "p25": 13.0,
+    "p75": 17.87,
     "low": 10.73,
-    "count": 119,
+    "count": 121,
     "cond": {
      "sealed": {
       "median": 14.99,
@@ -4937,15 +5017,15 @@
       "count": 22
      },
      "other": {
-      "median": 15.11,
+      "median": 15.49,
       "low": 10.73,
-      "count": 97
+      "count": 99
      }
     },
-    "total": 248,
-    "supply": 148,
-    "d1": -0.0053,
-    "d30": -0.0013
+    "total": 246,
+    "supply": 149,
+    "d1": 0.0053,
+    "d30": 0.004
    }
   },
   "spongebob-onepiece-2026-06": {
@@ -4954,6 +5034,15 @@
    "number": "02",
    "rarity": null,
    "deals": [
+    {
+     "title": "2026 McDonald’s x SpongeBob One Piece Happy Meal Toy Plankton X Usopp figure #2",
+     "price": 7.0,
+     "item": 1.0,
+     "ship": 6.0,
+     "url": "https://www.ebay.com/itm/398435722544?_skw=mcdonalds+spongebob+one+piece+usopp&hash=item5cc49ea530:g:TYsAAeSwWw1quIba",
+     "below": 0.416,
+     "image": "https://i.ebayimg.com/images/g/TYsAAeSwWw1quIba/s-l225.jpg"
+    },
     {
      "title": "McDonald's SpongeBob SquarePants x One Piece Plankton x Usopp Toy #2 2026",
      "price": 7.5,
@@ -4969,7 +5058,7 @@
      "item": 7.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/237229827162?_skw=mcdonalds+spongebob+one+piece+usopp&hash=item373bffe45a:g:ocMAAeSwIChrFFre",
-     "below": 0.334,
+     "below": 0.333,
      "image": "https://i.ebayimg.com/images/g/ocMAAeSwIChrFFre/s-l225.jpg"
     },
     {
@@ -4978,7 +5067,7 @@
      "item": 8.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/318930988363?_skw=mcdonalds+spongebob+one+piece+usopp&hash=item4a41c4ad4b:g:JXEAAeSwcTxquuXG",
-     "below": 0.333,
+     "below": 0.332,
      "image": "https://i.ebayimg.com/images/g/JXEAAeSwcTxquuXG/s-l225.jpg"
     },
     {
@@ -4987,17 +5076,8 @@
      "item": 2.5,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/206570767353?_skw=mcdonalds+spongebob+one+piece+usopp&hash=item301893c3f9:g:5esAAeSwLGlqsH6F",
-     "below": 0.291,
+     "below": 0.29,
      "image": "https://i.ebayimg.com/images/g/5esAAeSwLGlqsH6F/s-l225.jpg"
-    },
-    {
-     "title": "2026 NIB McDonald's Happy Meal Planton x Usopp SpongeBob x One Piece Toy",
-     "price": 8.5,
-     "item": 2.5,
-     "ship": 6.0,
-     "url": "https://www.ebay.com/itm/147575698834?_skw=mcdonalds+spongebob+one+piece+usopp&hash=item225c327592:g:pscAAeSwsyZqqb72",
-     "below": 0.291,
-     "image": "https://i.ebayimg.com/images/g/pscAAeSwsyZqqb72/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-06.png",
@@ -5006,28 +5086,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 11.99,
+    "date": "2026-12-29",
+    "median": 11.98,
     "p25": 10.5,
     "p75": 14.98,
-    "low": 7.5,
-    "count": 131,
+    "low": 7.0,
+    "count": 130,
     "cond": {
-     "other": {
-      "median": 11.98,
-      "low": 7.5,
-      "count": 119
-     },
      "sealed": {
       "median": 13.0,
       "low": 8.5,
       "count": 12
+     },
+     "other": {
+      "median": 11.98,
+      "low": 7.0,
+      "count": 118
      }
     },
     "total": 376,
-    "supply": 246,
-    "d1": 0.0,
-    "d30": -0.0279
+    "supply": 244,
+    "d1": -0.0008,
+    "d30": -0.0271
    }
   },
   "spongebob-onepiece-2026-07": {
@@ -5056,30 +5136,30 @@
     },
     {
      "title": "McDonald's SpongeBob x One Piece Happy Meal Toy #12 Gary X Chopper UNOPENED",
-     "price": 10.74,
+     "price": 10.75,
      "item": 2.75,
-     "ship": 7.99,
+     "ship": 8.0,
      "url": "https://www.ebay.com/itm/820358510100?_skw=mcdonalds+spongebob+one+piece+chopper&hash=itembf012d7614:g:UHsAAeSwDNVq-hEc",
      "below": 0.328,
      "image": "https://i.ebayimg.com/images/g/UHsAAeSwDNVq-hEc/s-l225.jpg"
     },
     {
      "title": "McDonalds SpongeBob One Piece GARY X CHOPPER Happy Meal Toy Figure.",
-     "price": 10.99,
+     "price": 11.0,
      "item": 3.0,
-     "ship": 7.99,
+     "ship": 8.0,
      "url": "https://www.ebay.com/itm/287661910022?_skw=mcdonalds+spongebob+one+piece+chopper&hash=item42f9fc6806:g:c1wAAeSw465q1~W8",
-     "below": 0.313,
+     "below": 0.312,
      "image": "https://i.ebayimg.com/images/g/c1wAAeSw465q1~W8/s-l225.jpg"
     },
     {
-     "title": "SpongeBob x One Piece Gary x Chopper #12 Figure w/Box McDonald's Happy Meal Toy",
-     "price": 10.99,
-     "item": 3.0,
-     "ship": 7.99,
-     "url": "https://www.ebay.com/itm/267838912068?_skw=mcdonalds+spongebob+one+piece+chopper&hash=item3e5c717644:g:UlsAAeSwQvpq8ipb",
-     "below": 0.313,
-     "image": "https://i.ebayimg.com/images/g/UlsAAeSwQvpq8ipb/s-l225.jpg"
+     "title": "New McDonald's SpongeBob x One Piece Happy Meal Toy #12 Gary X Chopper",
+     "price": 11.0,
+     "item": 5.2,
+     "ship": 5.8,
+     "url": "https://www.ebay.com/itm/257882751679?_skw=mcdonalds+spongebob+one+piece+chopper&hash=item3c0b0282bf:g:mfEAAeSw-zBrEImz",
+     "below": 0.312,
+     "image": "https://i.ebayimg.com/images/g/mfEAAeSw-zBrEImz/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-07.png",
@@ -5088,28 +5168,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.99,
-    "p25": 14.03,
-    "p75": 19.99,
+    "date": "2026-12-29",
+    "median": 16.0,
+    "p25": 14.13,
+    "p75": 20.0,
     "low": 10.0,
-    "count": 113,
+    "count": 112,
     "cond": {
      "other": {
-      "median": 15.99,
+      "median": 16.0,
       "low": 10.0,
-      "count": 108
+      "count": 107
      },
      "sealed": {
       "median": 17.98,
-      "low": 10.74,
+      "low": 10.75,
       "count": 5
      }
     },
-    "total": 194,
-    "supply": 113,
-    "d1": 0.0,
-    "d30": 0.0399
+    "total": 193,
+    "supply": 112,
+    "d1": 0.0006,
+    "d30": 0.0381
    }
   },
   "spongebob-onepiece-2026-08": {
@@ -5124,7 +5204,7 @@
      "item": 8.49,
      "ship": 1.0,
      "url": "https://www.ebay.com/itm/117535233609?_skw=mcdonalds+spongebob+one+piece+robin&hash=item1b5da55649:g:R6EAAeSwREhrAmZm",
-     "below": 0.406,
+     "below": 0.405,
      "image": "https://i.ebayimg.com/images/g/R6EAAeSwREhrAmZm/s-l225.jpg"
     },
     {
@@ -5133,7 +5213,7 @@
      "item": 10.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/147664814853?_skw=mcdonalds+spongebob+one+piece+robin&hash=item2261824305:g:3EYAAeSwE9Zq6ke0",
-     "below": 0.374,
+     "below": 0.373,
      "image": "https://i.ebayimg.com/images/g/3EYAAeSwE9Zq6ke0/s-l225.jpg"
     },
     {
@@ -5142,7 +5222,7 @@
      "item": 10.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/198860158703?_skw=mcdonalds+spongebob+one+piece+robin&hash=item2e4cfd36ef:g:9N0AAeSw~pVrGxF5",
-     "below": 0.374,
+     "below": 0.373,
      "image": "https://i.ebayimg.com/images/g/9N0AAeSw~pVrGxF5/s-l225.jpg"
     },
     {
@@ -5151,7 +5231,7 @@
      "item": 3.5,
      "ship": 6.95,
      "url": "https://www.ebay.com/itm/147667129230?_skw=mcdonalds+spongebob+one+piece+robin&hash=item2261a5938e:g:bKcAAeSwhENq6-f6",
-     "below": 0.346,
+     "below": 0.345,
      "image": "https://i.ebayimg.com/images/g/bKcAAeSwhENq6-f6/s-l225.jpg"
     },
     {
@@ -5160,7 +5240,7 @@
      "item": 4.1,
      "ship": 6.95,
      "url": "https://www.ebay.com/itm/820232745229?_skw=mcdonalds+spongebob+one+piece+robin&hash=itembef9ae710d:g:fdMAAeSwoC1qzXAm",
-     "below": 0.308,
+     "below": 0.307,
      "image": "https://i.ebayimg.com/images/g/fdMAAeSwoC1qzXAm/s-l225.jpg"
     }
    ],
@@ -5170,15 +5250,15 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.97,
+    "date": "2026-12-29",
+    "median": 15.95,
     "p25": 12.95,
-    "p75": 18.32,
+    "p75": 18.2,
     "low": 9.49,
     "count": 84,
     "cond": {
      "other": {
-      "median": 16.45,
+      "median": 16.22,
       "low": 9.49,
       "count": 76
      },
@@ -5188,10 +5268,10 @@
       "count": 8
      }
     },
-    "total": 152,
+    "total": 153,
     "supply": 84,
-    "d1": 0.0013,
-    "d30": -0.0197
+    "d1": -0.0013,
+    "d30": -0.0198
    }
   },
   "spongebob-onepiece-2026-09": {
@@ -5238,8 +5318,8 @@
     },
     {
      "title": "LARRY x FRANKY McDonald's Spongebob x One Piece Happy Meal Toy 2026",
-     "price": 11.85,
-     "item": 4.87,
+     "price": 11.86,
+     "item": 4.88,
      "ship": 6.98,
      "url": "https://www.ebay.com/itm/278320517229?_skw=mcdonalds+spongebob+one+piece+franky&hash=item40cd32106d:g:OusAAeSwEu1qkcMf",
      "below": 0.236,
@@ -5252,10 +5332,10 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 15.52,
     "p25": 13.54,
-    "p75": 17.35,
+    "p75": 17.36,
     "low": 8.98,
     "count": 84,
     "cond": {
@@ -5270,10 +5350,10 @@
       "count": 9
      }
     },
-    "total": 145,
+    "total": 146,
     "supply": 84,
     "d1": 0.0,
-    "d30": -0.0107
+    "d30": -0.0097
    }
   },
   "spongebob-onepiece-2026-10": {
@@ -5288,7 +5368,7 @@
      "item": 3.6,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/137977452918?_skw=mcdonalds+spongebob+one+piece+brook&hash=item202018d976:g:RawAAeSw0~5rDk3A",
-     "below": 0.25,
+     "below": 0.244,
      "image": "https://i.ebayimg.com/images/g/RawAAeSw0~5rDk3A/s-l225.jpg"
     },
     {
@@ -5297,7 +5377,7 @@
      "item": 4.95,
      "ship": 5.95,
      "url": "https://www.ebay.com/itm/840059452514?_skw=mcdonalds+spongebob+one+piece+brook&hash=itemc39771fc62:g:RwAAAeSwYSZq3mn~",
-     "below": 0.228,
+     "below": 0.221,
      "image": "https://i.ebayimg.com/images/g/RwAAAeSwYSZq3mn~/s-l225.jpg"
     },
     {
@@ -5306,7 +5386,7 @@
      "item": 3.99,
      "ship": 6.99,
      "url": "https://www.ebay.com/itm/237170166766?_skw=mcdonalds+spongebob+one+piece+brook&hash=item3738718bee:g:1B8AAeSwNm9q74mZ",
-     "below": 0.222,
+     "below": 0.216,
      "image": "https://i.ebayimg.com/images/g/1B8AAeSwNm9q74mZ/s-l225.jpg"
     },
     {
@@ -5315,7 +5395,7 @@
      "item": 11.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/800741029018?_skw=mcdonalds+spongebob+one+piece+brook&hash=itemba6fe2749a:g:UnYAAeSwo29qvb-y",
-     "below": 0.221,
+     "below": 0.214,
      "image": "https://i.ebayimg.com/images/g/UnYAAeSwo29qvb-y/s-l225.jpg"
     }
    ],
@@ -5325,17 +5405,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 14.12,
-    "p25": 12.83,
+    "date": "2026-12-29",
+    "median": 14.0,
+    "p25": 12.71,
     "p75": 16.98,
     "low": 10.59,
-    "count": 130,
+    "count": 129,
     "cond": {
      "other": {
-      "median": 14.0,
+      "median": 13.99,
       "low": 10.59,
-      "count": 122
+      "count": 121
      },
      "sealed": {
       "median": 15.48,
@@ -5343,10 +5423,10 @@
       "count": 8
      }
     },
-    "total": 189,
-    "supply": 123,
-    "d1": 0.0021,
-    "d30": -0.0375
+    "total": 198,
+    "supply": 129,
+    "d1": -0.0085,
+    "d30": -0.0436
    }
   },
   "spongebob-onepiece-2026-11": {
@@ -5357,11 +5437,11 @@
    "deals": [
     {
      "title": "2026 McDonald's SpongeBob x One Piece Mr. Krabs x Jinbe Happy Meal Toy- Loose",
-     "price": 8.83,
+     "price": 8.5,
      "item": 1.5,
-     "ship": 7.33,
+     "ship": 7.0,
      "url": "https://www.ebay.com/itm/800977620528?_skw=mcdonalds+spongebob+one+piece+jinbe&hash=itemba7dfc8e30:g:XaMAAeSwh3drCuan",
-     "below": 0.411,
+     "below": 0.433,
      "image": "https://i.ebayimg.com/images/g/XaMAAeSwh3drCuan/s-l225.jpg"
     },
     {
@@ -5383,6 +5463,15 @@
      "image": "https://i.ebayimg.com/images/g/bm8AAeSw8qtqwUMl/s-l225.jpg"
     },
     {
+     "title": "McDonalds SpongeBob One Piece MR. KRABS X JINBE Happy Meal Toy #10 Figure 2026",
+     "price": 10.0,
+     "item": 3.0,
+     "ship": 7.0,
+     "url": "https://www.ebay.com/itm/287661929869?_skw=mcdonalds+spongebob+one+piece+jinbe&hash=item42f9fcb58d:g:Z2QAAeSwT55q1~N0",
+     "below": 0.333,
+     "image": "https://i.ebayimg.com/images/g/Z2QAAeSwT55q1~N0/s-l225.jpg"
+    },
+    {
      "title": "McDonald's SpongeBob SquarePants x One Piece Mr. Krabs x Jinbe 10 2026 Brand New",
      "price": 10.0,
      "item": 10.0,
@@ -5390,15 +5479,6 @@
      "url": "https://www.ebay.com/itm/366830919271?_skw=mcdonalds+spongebob+one+piece+jinbe&hash=item5568d39e67:g:DvMAAeSwKThrA273",
      "below": 0.333,
      "image": "https://i.ebayimg.com/images/g/DvMAAeSwKThrA273/s-l225.jpg"
-    },
-    {
-     "title": "McDonalds SpongeBob One Piece MR. KRABS X JINBE Happy Meal Toy #10 Figure 2026",
-     "price": 10.33,
-     "item": 3.0,
-     "ship": 7.33,
-     "url": "https://www.ebay.com/itm/287661929869?_skw=mcdonalds+spongebob+one+piece+jinbe&hash=item42f9fcb58d:g:Z2QAAeSwT55q1~N0",
-     "below": 0.311,
-     "image": "https://i.ebayimg.com/images/g/Z2QAAeSwT55q1~N0/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-11.png",
@@ -5407,28 +5487,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.0,
-    "p25": 12.56,
-    "p75": 17.32,
-    "low": 8.83,
+    "date": "2026-12-29",
+    "median": 14.99,
+    "p25": 12.3,
+    "p75": 16.99,
+    "low": 8.5,
     "count": 124,
     "cond": {
      "other": {
-      "median": 15.0,
-      "low": 8.83,
+      "median": 14.99,
+      "low": 8.5,
       "count": 114
      },
      "sealed": {
-      "median": 15.55,
+      "median": 15.38,
       "low": 9.99,
       "count": 10
      }
     },
-    "total": 218,
-    "supply": 135,
-    "d1": 0.0,
-    "d30": -0.0024
+    "total": 219,
+    "supply": 136,
+    "d1": -0.0007,
+    "d30": -0.0032
    }
   },
   "spongebob-onepiece-2026-12": {
@@ -5443,7 +5523,7 @@
      "item": 3.49,
      "ship": 6.36,
      "url": "https://www.ebay.com/itm/307285489520?_skw=mcdonalds+spongebob+one+piece+blackbeard&hash=item478ba47770:g:BeoAAeSwPXdq-yKQ",
-     "below": 0.361,
+     "below": 0.359,
      "image": "https://i.ebayimg.com/images/g/BeoAAeSwPXdq-yKQ/s-l225.jpg"
     },
     {
@@ -5452,7 +5532,7 @@
      "item": 9.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/287768937980?_skw=mcdonalds+spongebob+one+piece+blackbeard&hash=item43005d85fc:g:L6MAAeSwcP1q04EH",
-     "below": 0.352,
+     "below": 0.35,
      "image": "https://i.ebayimg.com/images/g/L6MAAeSwcP1q04EH/s-l225.jpg"
     },
     {
@@ -5461,7 +5541,7 @@
      "item": 10.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/147694966457?_skw=mcdonalds+spongebob+one+piece+blackbeard&hash=item22634e56b9:g:HFcAAeSwy6lq6kal",
-     "below": 0.351,
+     "below": 0.349,
      "image": "https://i.ebayimg.com/images/g/HFcAAeSwy6lq6kal/s-l225.jpg"
     },
     {
@@ -5470,7 +5550,7 @@
      "item": 11.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/198860508834?_skw=mcdonalds+spongebob+one+piece+blackbeard&hash=item2e4d028ea2:g:J7sAAeSwo1RrG1JH",
-     "below": 0.287,
+     "below": 0.284,
      "image": "https://i.ebayimg.com/images/g/J7sAAeSwo1RrG1JH/s-l225.jpg"
     },
     {
@@ -5479,7 +5559,7 @@
      "item": 4.99,
      "ship": 6.36,
      "url": "https://www.ebay.com/itm/960201083419?_skw=mcdonalds+spongebob+one+piece+blackbeard&hash=itemdf9071ca1b:g:oy4AAeSwh5Bq-iqf",
-     "below": 0.264,
+     "below": 0.261,
      "image": "https://i.ebayimg.com/images/g/oy4AAeSwh5Bq-iqf/s-l225.jpg"
     }
    ],
@@ -5489,17 +5569,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.42,
-    "p25": 13.55,
-    "p75": 17.67,
+    "date": "2026-12-29",
+    "median": 15.36,
+    "p25": 13.36,
+    "p75": 17.44,
     "low": 9.85,
-    "count": 86,
+    "count": 87,
     "cond": {
      "other": {
       "median": 15.36,
       "low": 9.85,
-      "count": 85
+      "count": 86
      },
      "sealed": {
       "median": 18.36,
@@ -5507,10 +5587,10 @@
       "count": 1
      }
     },
-    "total": 135,
-    "supply": 86,
-    "d1": 0.0039,
-    "d30": -0.006
+    "total": 134,
+    "supply": 87,
+    "d1": -0.0039,
+    "d30": -0.0091
    }
   },
   "spongebob-onepiece-2026-13": {
@@ -5525,8 +5605,8 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.0,
+    "date": "2026-12-29",
+    "median": 14.71,
     "p25": 14.02,
     "p75": 18.52,
     "low": 13.03,
@@ -5538,15 +5618,15 @@
       "count": 3
      },
      "other": {
-      "median": 15.02,
+      "median": 14.43,
       "low": 13.03,
       "count": 13
      }
     },
-    "total": 31,
+    "total": 32,
     "supply": 16,
-    "d1": 0.0,
-    "d30": -0.0084
+    "d1": -0.0193,
+    "d30": -0.0324
    }
   },
   "spongebob-onepiece-2026-14": {
@@ -5557,30 +5637,48 @@
    "deals": [
     {
      "title": "McDonald's SpongeBob SquarePants x One Piece Barnacle Boy x Koby Toy 2026",
-     "price": 9.35,
+     "price": 9.2,
      "item": 3.0,
-     "ship": 6.35,
+     "ship": 6.2,
      "url": "https://www.ebay.com/itm/960204871719?_skw=mcdonalds+spongebob+one+piece+koby&hash=itemdf90ab9827:g:0gAAAeSwJUVq-3B0",
-     "below": 0.302,
+     "below": 0.315,
      "image": "https://i.ebayimg.com/images/g/0gAAAeSwJUVq-3B0/s-l225.jpg"
     },
     {
      "title": "McDonald’s SpongeBob SquarePants x One Piece Barnacle Boy Koby Toy ",
-     "price": 9.35,
+     "price": 9.2,
      "item": 3.0,
-     "ship": 6.35,
+     "ship": 6.2,
      "url": "https://www.ebay.com/itm/860201813978?_skw=mcdonalds+spongebob+one+piece+koby&hash=itemc8480607da:g:nLcAAeSw6HxrEJeL",
-     "below": 0.302,
+     "below": 0.315,
      "image": "https://i.ebayimg.com/images/g/nLcAAeSw6HxrEJeL/s-l225.jpg"
     },
     {
+     "title": "McDonald's Barnacle Boy x Koby Action Figure SpongeBob SquarePants x One Piece",
+     "price": 10.08,
+     "item": 3.88,
+     "ship": 6.2,
+     "url": "https://www.ebay.com/itm/407448228853?_skw=mcdonalds+spongebob+one+piece+koby&hash=item5eddce93f5:g:9tYAAeSwKdprKUml",
+     "below": 0.249,
+     "image": "https://i.ebayimg.com/images/g/9tYAAeSwKdprKUml/s-l225.jpg"
+    },
+    {
      "title": "McDonald's One Piece x SpongeBob 2026 Barnacle Boy x Koby #6 Happy Meal Toy",
-     "price": 10.34,
+     "price": 10.19,
      "item": 3.99,
-     "ship": 6.35,
+     "ship": 6.2,
      "url": "https://www.ebay.com/itm/880210479278?_skw=mcdonalds+spongebob+one+piece+koby&hash=itemccf0a208ae:g:RjwAAeSwFY5qvy9S",
-     "below": 0.228,
+     "below": 0.241,
      "image": "https://i.ebayimg.com/images/g/RjwAAeSwFY5qvy9S/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's SpongeBob SquarePants x One Piece Barnacle Boy Koby #6 Boxed 2026",
+     "price": 10.69,
+     "item": 4.49,
+     "ship": 6.2,
+     "url": "https://www.ebay.com/itm/366677203432?_skw=mcdonalds+spongebob+one+piece+koby&hash=item555faa19e8:g:qDYAAeSwQIRqrYk9",
+     "below": 0.204,
+     "image": "https://i.ebayimg.com/images/g/qDYAAeSwQIRqrYk9/s-l225.jpg"
     }
    ],
    "image": "assets/toys/spongebob-onepiece-2026-14.png",
@@ -5589,28 +5687,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 13.4,
-    "p25": 12.05,
-    "p75": 16.35,
-    "low": 9.35,
-    "count": 113,
+    "date": "2026-12-29",
+    "median": 13.43,
+    "p25": 12.0,
+    "p75": 16.2,
+    "low": 9.2,
+    "count": 114,
     "cond": {
      "other": {
-      "median": 13.57,
-      "low": 9.35,
-      "count": 102
+      "median": 13.7,
+      "low": 9.2,
+      "count": 103
      },
      "sealed": {
-      "median": 12.35,
-      "low": 11.34,
+      "median": 12.2,
+      "low": 11.19,
       "count": 11
      }
     },
     "total": 177,
-    "supply": 113,
-    "d1": -0.0022,
-    "d30": -0.0076
+    "supply": 114,
+    "d1": 0.0022,
+    "d30": -0.0051
    }
   },
   "spongebob-onepiece-2026-15": {
@@ -5652,7 +5750,7 @@
      "item": 3.99,
      "ship": 6.75,
      "url": "https://www.ebay.com/itm/820243285784?_skw=mcdonalds+spongebob+one+piece+garp&hash=itembefa4f4718:g:ToUAAeSwiVdq0Uup",
-     "below": 0.246,
+     "below": 0.247,
      "image": "https://i.ebayimg.com/images/g/ToUAAeSwiVdq0Uup/s-l225.jpg"
     },
     {
@@ -5671,17 +5769,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 14.25,
-    "p25": 12.56,
+    "date": "2026-12-29",
+    "median": 14.26,
+    "p25": 12.5,
     "p75": 16.74,
     "low": 9.75,
-    "count": 116,
+    "count": 115,
     "cond": {
      "other": {
       "median": 14.25,
       "low": 9.75,
-      "count": 99
+      "count": 98
      },
      "sealed": {
       "median": 14.48,
@@ -5690,9 +5788,9 @@
      }
     },
     "total": 178,
-    "supply": 116,
-    "d1": 0.0,
-    "d30": -0.0091
+    "supply": 115,
+    "d1": 0.0007,
+    "d30": -0.0085
    }
   },
   "pokemon-toys-2026-01": {
@@ -5701,6 +5799,24 @@
    "number": "01",
    "rarity": null,
    "deals": [
+    {
+     "title": "2026 McDonalds Pokemon Pikachu Toy and Box (No Cards)",
+     "price": 10.0,
+     "item": 10.0,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/880244271108?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=itemccf2a5a804:g:vucAAeSw2VBrMwuQ",
+     "below": 0.285,
+     "image": "https://i.ebayimg.com/images/g/vucAAeSw2VBrMwuQ/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's Pokemon Pikachu Yellow Figure Toy 2026 Ages 3+ Years",
+     "price": 10.0,
+     "item": 4.0,
+     "ship": 6.0,
+     "url": "https://www.ebay.com/itm/327530970690?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=item4c425dfe42:g:tdAAAeSwVylrMrRp",
+     "below": 0.285,
+     "image": "https://i.ebayimg.com/images/g/tdAAAeSwVylrMrRp/s-l225.jpg"
+    },
     {
      "title": "Pikachu 2026 McDonald’s Happy Meal Toy Pokemon",
      "price": 10.2,
@@ -5711,6 +5827,15 @@
      "image": "https://i.ebayimg.com/images/g/2-QAAeSweptrBqWn/s-l225.jpg"
     },
     {
+     "title": "2026 McDonalds POKEMON Pikachu Happy Meal Mini Box Toy Clip Keychain Charm",
+     "price": 10.76,
+     "item": 4.99,
+     "ship": 5.77,
+     "url": "https://www.ebay.com/itm/267885057791?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=item3e5f3196ff:g:yt0AAeSwHzVrM0KQ",
+     "below": 0.231,
+     "image": "https://i.ebayimg.com/images/g/yt0AAeSwHzVrM0KQ/s-l225.jpg"
+    },
+    {
      "title": "2026 McDonalds Pokemon Pikachu Happy Meal Toy Figure w/ Box No Cards",
      "price": 10.99,
      "item": 4.99,
@@ -5718,33 +5843,6 @@
      "url": "https://www.ebay.com/itm/800914235985?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=itemba7a356251:g:BiMAAeSw42hq982B",
      "below": 0.214,
      "image": "https://i.ebayimg.com/images/g/BiMAAeSw42hq982B/s-l225.jpg"
-    },
-    {
-     "title": "McDonald's 2026 Pokemon 30th Happy Meal Pikachu Toy & Box Code No Cards",
-     "price": 10.99,
-     "item": 4.99,
-     "ship": 6.0,
-     "url": "https://www.ebay.com/itm/168930062018?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=item2755042ec2:g:rpMAAeSwsMNq9Omg",
-     "below": 0.214,
-     "image": "https://i.ebayimg.com/images/g/rpMAAeSwsMNq9Omg/s-l225.jpg"
-    },
-    {
-     "title": "2026 McDonald's Pokémon 30th Anniversary Pikachu Happy Meal Box Flat Unfolded",
-     "price": 10.99,
-     "item": 10.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/147727952211?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=item226545a953:g:vGwAAeSw~htrIWHB",
-     "below": 0.214,
-     "image": "https://i.ebayimg.com/images/g/vGwAAeSw~htrIWHB/s-l225.jpg"
-    },
-    {
-     "title": "2026 Pokémon McDonald’s Happy Meal Toy Pikachu Limited Edition Rare!",
-     "price": 10.99,
-     "item": 4.99,
-     "ship": 6.0,
-     "url": "https://www.ebay.com/itm/377643703118?_skw=mcdonalds+pokemon+2026+toy+Pikachu&hash=item57ed519b4e:g:yr4AAeSwV7lq95e4",
-     "below": 0.214,
-     "image": "https://i.ebayimg.com/images/g/yr4AAeSwV7lq95e4/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-01.png",
@@ -5753,17 +5851,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 13.99,
     "p25": 11.99,
     "p75": 15.47,
-    "low": 10.2,
-    "count": 44,
+    "low": 10.0,
+    "count": 48,
     "cond": {
      "other": {
       "median": 12.99,
-      "low": 10.2,
-      "count": 37
+      "low": 10.0,
+      "count": 41
      },
      "sealed": {
       "median": 19.5,
@@ -5771,10 +5869,10 @@
       "count": 7
      }
     },
-    "total": 650,
-    "supply": 143,
-    "d1": -0.0528,
-    "d30": 0.0272
+    "total": 659,
+    "supply": 158,
+    "d1": 0.0,
+    "d30": 0.0217
    }
   },
   "pokemon-toys-2026-02": {
@@ -5785,11 +5883,11 @@
    "deals": [
     {
      "title": "2026 McDonald’s Pokémon Happy Meal BULBASAUR Apple Slices Package",
-     "price": 9.99,
+     "price": 9.75,
      "item": 2.0,
-     "ship": 7.99,
+     "ship": 7.75,
      "url": "https://www.ebay.com/itm/377694579069?_skw=mcdonalds+pokemon+2026+toy+Bulbasaur&hash=item57f059e97d:g:7ZoAAeSwJZNrD4k9",
-     "below": 0.334,
+     "below": 0.349,
      "image": "https://i.ebayimg.com/images/g/7ZoAAeSwJZNrD4k9/s-l225.jpg"
     },
     {
@@ -5803,11 +5901,11 @@
     },
     {
      "title": "2026 McDonald’s Happy Meal Pokémon Toy Bulbasaur - No Cards",
-     "price": 11.86,
+     "price": 11.62,
      "item": 3.87,
-     "ship": 7.99,
+     "ship": 7.75,
      "url": "https://www.ebay.com/itm/128273377230?_skw=mcdonalds+pokemon+2026+toy+Bulbasaur&hash=item1dddb067ce:g:5BUAAeSwio5q-jRp",
-     "below": 0.209,
+     "below": 0.224,
      "image": "https://i.ebayimg.com/images/g/5BUAAeSwio5q-jRp/s-l225.jpg"
     }
    ],
@@ -5817,28 +5915,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 14.99,
-    "p25": 13.52,
-    "p75": 17.98,
-    "low": 9.99,
+    "date": "2026-12-29",
+    "median": 14.98,
+    "p25": 13.45,
+    "p75": 17.74,
+    "low": 9.75,
     "count": 54,
     "cond": {
      "other": {
-      "median": 14.97,
-      "low": 9.99,
+      "median": 14.75,
+      "low": 9.75,
       "count": 49
      },
      "sealed": {
       "median": 19.99,
-      "low": 15.48,
+      "low": 15.24,
       "count": 5
      }
     },
-    "total": 212,
-    "supply": 57,
-    "d1": 0.0007,
-    "d30": 0.0609
+    "total": 219,
+    "supply": 59,
+    "d1": -0.0007,
+    "d30": 0.0589
    }
   },
   "pokemon-toys-2026-03": {
@@ -5848,21 +5946,12 @@
    "rarity": null,
    "deals": [
     {
-     "title": "2026 Pokemon x McDonalds Happy Meal - CHARMANDER Toy and Box (NO CARDS)",
-     "price": 11.99,
-     "item": 11.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/366867971892?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item556b08ff34:g:QuEAAeSw7LtrF~Bq",
-     "below": 0.3,
-     "image": "https://i.ebayimg.com/images/g/QuEAAeSw7LtrF~Bq/s-l225.jpg"
-    },
-    {
      "title": "2026 McDonald's Pokémon Charmander Happy Meal Keychain Toy w/ Original Box",
      "price": 12.0,
      "item": 12.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/267869034620?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item3e5e3d187c:g:dnIAAeSwektrGthV",
-     "below": 0.3,
+     "below": 0.327,
      "image": "https://i.ebayimg.com/images/g/dnIAAeSwektrGthV/s-l225.jpg"
     },
     {
@@ -5871,17 +5960,8 @@
      "item": 12.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/147719236798?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item2264c0acbe:g:YAEAAeSwkUhrF6ou",
-     "below": 0.242,
+     "below": 0.272,
      "image": "https://i.ebayimg.com/images/g/YAEAAeSwkUhrF6ou/s-l225.jpg"
-    },
-    {
-     "title": "McDonald's Pokémon Charmander Happy Meal Toy Keychain 2026",
-     "price": 12.99,
-     "item": 12.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/237231386743?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item373c17b077:g:8AYAAeSwgP5rFYvJ",
-     "below": 0.242,
-     "image": "https://i.ebayimg.com/images/g/8AYAAeSwgP5rFYvJ/s-l225.jpg"
     },
     {
      "title": "McDonald's 2026 Pokemon 30th Happy Meal Toy-Charmander  (No Cards)",
@@ -5889,8 +5969,26 @@
      "item": 12.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/117555718745?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item1b5eddea59:g:c7wAAeSwCpxrEcOa",
-     "below": 0.242,
+     "below": 0.272,
      "image": "https://i.ebayimg.com/images/g/c7wAAeSwCpxrEcOa/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's Pokémon Charmander Happy Meal Toy Keychain 2026",
+     "price": 12.99,
+     "item": 12.99,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/237231386743?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item373c17b077:g:8AYAAeSwgP5rFYvJ",
+     "below": 0.272,
+     "image": "https://i.ebayimg.com/images/g/8AYAAeSwgP5rFYvJ/s-l225.jpg"
+    },
+    {
+     "title": "2026 McDonald's Pokémon CHARMANDER Apple Slices Package",
+     "price": 13.14,
+     "item": 2.0,
+     "ship": 11.14,
+     "url": "https://www.ebay.com/itm/377694535651?_skw=mcdonalds+pokemon+2026+toy+Charmander&hash=item57f0593fe3:g:wS8AAeSwOHBrD4SF",
+     "below": 0.263,
+     "image": "https://i.ebayimg.com/images/g/wS8AAeSwOHBrD4SF/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-03.png",
@@ -5899,28 +5997,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 17.14,
-    "p25": 14.97,
-    "p75": 20.09,
-    "low": 11.99,
-    "count": 39,
+    "date": "2026-12-29",
+    "median": 17.84,
+    "p25": 15.46,
+    "p75": 20.35,
+    "low": 12.0,
+    "count": 38,
     "cond": {
      "other": {
-      "median": 16.14,
-      "low": 11.99,
-      "count": 37
+      "median": 17.37,
+      "low": 12.0,
+      "count": 36
      },
      "sealed": {
-      "median": 25.35,
+      "median": 25.36,
       "low": 20.09,
       "count": 2
      }
     },
-    "total": 218,
-    "supply": 43,
-    "d1": -0.0256,
-    "d30": 0.1414
+    "total": 217,
+    "supply": 41,
+    "d1": 0.0408,
+    "d30": 0.1812
    }
   },
   "pokemon-toys-2026-04": {
@@ -5935,7 +6033,7 @@
      "item": 12.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/257894663984?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=item3c0bb84730:g:1VgAAeSwo51rHHOM",
-     "below": 0.59,
+     "below": 0.557,
      "image": "https://i.ebayimg.com/images/g/1VgAAeSwo51rHHOM/s-l225.jpg"
     },
     {
@@ -5944,8 +6042,17 @@
      "item": 13.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/227651716697?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=item3501198659:g:3ssAAeSwKOZrF0Os",
-     "below": 0.556,
+     "below": 0.52,
      "image": "https://i.ebayimg.com/images/g/3ssAAeSwKOZrF0Os/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's Pokémon SQUIRTLE 2026 Happy Meal Toy Keychain Toy Only",
+     "price": 14.5,
+     "item": 14.5,
+     "ship": 0.0,
+     "url": "https://www.ebay.com/itm/366909444462?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=item556d81d16e:g:I84AAeSw1VJrMpV1",
+     "below": 0.465,
+     "image": "https://i.ebayimg.com/images/g/I84AAeSw1VJrMpV1/s-l225.jpg"
     },
     {
      "title": "McDonald's Pokémon SQUIRTLE 2026 Happy Meal Toy only no cards",
@@ -5953,7 +6060,7 @@
      "item": 15.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/366899850633?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=item556cef6d89:g:xZAAAeSw6cZrKzJq",
-     "below": 0.487,
+     "below": 0.446,
      "image": "https://i.ebayimg.com/images/g/xZAAAeSw6cZrKzJq/s-l225.jpg"
     },
     {
@@ -5962,17 +6069,8 @@
      "item": 16.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/407337790063?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=item5ed7396a6f:g:OA8AAeSwOIRq6mKt",
-     "below": 0.419,
+     "below": 0.373,
      "image": "https://i.ebayimg.com/images/g/OA8AAeSwOIRq6mKt/s-l225.jpg"
-    },
-    {
-     "title": "2026 McDonalds Happy Meal POKEMON SQUIRTLE NEW In Box.",
-     "price": 19.99,
-     "item": 19.99,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/801043437743?_skw=mcdonalds+pokemon+2026+toy+Squirtle&hash=itemba81e8d8af:g:oVEAAeSwRl5rIIgu&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJHkNhQhHUeJSntHvpMu%2BZ6ShEd4Sq0xkie%2BlUSqIPMsR8EVDO9DuQXf6iuw5Oyo%2FiWYEc17RLaw0qaZn%2FGNoM2zQg9TpVgpP3m7ikV85VaoH2aobrpBpQVSFFUWgZ2pT6Krlywi1FZqm59OjXp%2FzFSzzpktFsoFeLCaQgY2thtDCEV7gM5xZNS8wlQHKiMvZ7O0EJ7za%2BXKEmyq0HzUUqvBzmNxv4TscgHRd1xJHimX56pBguWoTt8DHha5Z%2B17iDj8Ea8y5c9xosd2BineapsB%2FFvq6q5Dxw5HHPGuvmtEU6PRtv09eGhgqqUnjUNr%2Fo%3D",
-     "below": 0.317,
-     "image": "https://i.ebayimg.com/images/g/oVEAAeSwRl5rIIgu/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-04.png",
@@ -5981,28 +6079,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 29.25,
-    "p25": 27.07,
-    "p75": 31.25,
+    "date": "2026-12-29",
+    "median": 27.09,
+    "p25": 24.92,
+    "p75": 29.1,
     "low": 12.0,
     "count": 44,
     "cond": {
      "other": {
-      "median": 29.25,
+      "median": 27.08,
       "low": 12.0,
       "count": 41
      },
      "sealed": {
-      "median": 31.21,
+      "median": 29.06,
       "low": 19.99,
       "count": 3
      }
     },
-    "total": 170,
+    "total": 175,
     "supply": 44,
-    "d1": 0.0902,
-    "d30": 0.101
+    "d1": -0.0738,
+    "d30": 0.0168
    }
   },
   "pokemon-toys-2026-05": {
@@ -6017,7 +6115,7 @@
      "item": 9.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/840216836979?_skw=mcdonalds+pokemon+2026+toy+Rowlet&hash=itemc3a0d37b73:g:qgEAAeSwazdrHk4X",
-     "below": 0.449,
+     "below": 0.445,
      "image": "https://i.ebayimg.com/images/g/qgEAAeSwazdrHk4X/s-l225.jpg"
     },
     {
@@ -6026,7 +6124,7 @@
      "item": 10.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/820452114759?_skw=mcdonalds+pokemon+2026+toy+Rowlet&hash=itembf06c1c147:g:pncAAeSwvLlrF6w-",
-     "below": 0.327,
+     "below": 0.323,
      "image": "https://i.ebayimg.com/images/g/pncAAeSwvLlrF6w-/s-l225.jpg"
     },
     {
@@ -6035,7 +6133,7 @@
      "item": 4.99,
      "ship": 6.5,
      "url": "https://www.ebay.com/itm/900166498937?_skw=mcdonalds+pokemon+2026+toy+Rowlet&hash=itemd1961aba79:g:tYcAAeSwy15rHfim",
-     "below": 0.297,
+     "below": 0.292,
      "image": "https://i.ebayimg.com/images/g/tYcAAeSwy15rHfim/s-l225.jpg"
     },
     {
@@ -6044,16 +6142,16 @@
      "item": 12.0,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/801036868530?_skw=mcdonalds+pokemon+2026+toy+Rowlet&hash=itemba81849bb2:g:fxcAAeSwektrHg0C",
-     "below": 0.266,
+     "below": 0.261,
      "image": "https://i.ebayimg.com/images/g/fxcAAeSwektrHg0C/s-l225.jpg"
     },
     {
      "title": "Rowlet McDonald's Pokémon Happy Meal Toy 2026",
-     "price": 12.09,
+     "price": 12.1,
      "item": 2.0,
-     "ship": 10.09,
+     "ship": 10.1,
      "url": "https://www.ebay.com/itm/366876202041?_skw=mcdonalds+pokemon+2026+toy+Rowlet&hash=item556b869439:g:wSUAAeSwUmdrHKrB",
-     "below": 0.26,
+     "below": 0.254,
      "image": "https://i.ebayimg.com/images/g/wSUAAeSwUmdrHKrB/s-l225.jpg"
     }
    ],
@@ -6063,28 +6161,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 16.34,
-    "p25": 13.21,
+    "date": "2026-12-29",
+    "median": 16.23,
+    "p25": 13.29,
     "p75": 20.09,
     "low": 9.0,
-    "count": 37,
+    "count": 38,
     "cond": {
      "other": {
       "median": 16.09,
       "low": 9.0,
-      "count": 34
+      "count": 35
      },
      "sealed": {
-      "median": 19.96,
-      "low": 19.04,
+      "median": 19.97,
+      "low": 19.05,
       "count": 3
      }
     },
-    "total": 192,
-    "supply": 37,
-    "d1": 0.0,
-    "d30": -0.133
+    "total": 195,
+    "supply": 38,
+    "d1": -0.0067,
+    "d30": -0.1256
    }
   },
   "pokemon-toys-2026-06": {
@@ -6099,7 +6197,7 @@
      "item": 3.0,
      "ship": 8.57,
      "url": "https://www.ebay.com/itm/307354739647?_skw=mcdonalds+pokemon+2026+toy+Sprigatito&hash=item478fc523bf:g:a6QAAeSwVFtrMJ-m",
-     "below": 0.256,
+     "below": 0.257,
      "image": "https://i.ebayimg.com/images/g/a6QAAeSwVFtrMJ-m/s-l225.jpg"
     },
     {
@@ -6108,7 +6206,7 @@
      "item": 11.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/407418930292?_skw=mcdonalds+pokemon+2026+toy+Sprigatito&hash=item5edc0f8474:g:0L4AAeSwTbtrF6uo",
-     "below": 0.229,
+     "below": 0.23,
      "image": "https://i.ebayimg.com/images/g/0L4AAeSwTbtrF6uo/s-l225.jpg"
     },
     {
@@ -6117,7 +6215,7 @@
      "item": 11.0,
      "ship": 0.99,
      "url": "https://www.ebay.com/itm/801054464370?_skw=mcdonalds+pokemon+2026+toy+Sprigatito&hash=itemba82911972:g:bfQAAeSwbUdrJElL",
-     "below": 0.229,
+     "below": 0.23,
      "image": "https://i.ebayimg.com/images/g/bfQAAeSwbUdrJElL/s-l225.jpg"
     }
    ],
@@ -6127,28 +6225,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 15.56,
+    "date": "2026-12-29",
+    "median": 15.57,
     "p25": 14.56,
-    "p75": 18.55,
+    "p75": 18.56,
     "low": 11.57,
-    "count": 47,
+    "count": 48,
     "cond": {
      "other": {
-      "median": 15.56,
+      "median": 15.57,
       "low": 11.57,
-      "count": 45
+      "count": 46
      },
      "sealed": {
-      "median": 23.06,
+      "median": 23.07,
       "low": 15.52,
       "count": 2
      }
     },
-    "total": 187,
-    "supply": 47,
-    "d1": -0.0006,
-    "d30": 0.0018
+    "total": 191,
+    "supply": 48,
+    "d1": 0.0006,
+    "d30": 0.0095
    }
   },
   "pokemon-toys-2026-07": {
@@ -6158,21 +6256,12 @@
    "rarity": null,
    "deals": [
     {
-     "title": "McDonald's 2026 Pokemon 30th Anniversary Happy Meal Eevee - Keychain Only",
-     "price": 11.9,
-     "item": 3.5,
-     "ship": 8.4,
-     "url": "https://www.ebay.com/itm/377766920727?_skw=mcdonalds+pokemon+2026+toy+Eevee&hash=item57f4a9c217:g:ZhoAAeSwa61rMAj6",
-     "below": 0.316,
-     "image": "https://i.ebayimg.com/images/g/ZhoAAeSwa61rMAj6/s-l225.jpg"
-    },
-    {
      "title": "McDonald's Pokemon 2026 Eevee Happy Meal Toy with Box",
      "price": 12.9,
      "item": 4.5,
      "ship": 8.4,
      "url": "https://www.ebay.com/itm/377712878920?_skw=mcdonalds+pokemon+2026+toy+Eevee&hash=item57f1712548:g:mdEAAeSwRZ9rDx7v",
-     "below": 0.259,
+     "below": 0.261,
      "image": "https://i.ebayimg.com/images/g/mdEAAeSwRZ9rDx7v/s-l225.jpg"
     },
     {
@@ -6181,7 +6270,7 @@
      "item": 12.99,
      "ship": 0.0,
      "url": "https://www.ebay.com/itm/138030458326?_skw=mcdonalds+pokemon+2026+toy+Eevee&hash=item202341a5d6:g:qg0AAeSwBl1rLoff",
-     "below": 0.253,
+     "below": 0.256,
      "image": "https://i.ebayimg.com/images/g/qg0AAeSwBl1rLoff/s-l225.jpg"
     }
    ],
@@ -6191,17 +6280,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 17.4,
+    "date": "2026-12-29",
+    "median": 17.45,
     "p25": 15.39,
-    "p75": 19.39,
-    "low": 11.9,
-    "count": 35,
+    "p75": 19.54,
+    "low": 12.9,
+    "count": 34,
     "cond": {
      "other": {
-      "median": 16.7,
-      "low": 11.9,
-      "count": 32
+      "median": 17.4,
+      "low": 12.9,
+      "count": 31
      },
      "sealed": {
       "median": 19.99,
@@ -6210,9 +6299,9 @@
      }
     },
     "total": 251,
-    "supply": 44,
-    "d1": 0.0,
-    "d30": 0.1059
+    "supply": 43,
+    "d1": 0.0029,
+    "d30": 0.0977
    }
   },
   "pokemon-toys-2026-08": {
@@ -6240,6 +6329,15 @@
      "image": "https://i.ebayimg.com/images/g/~qYAAeSwDQFrBh4I/s-l225.jpg"
     },
     {
+     "title": "McDonald's Pokémon Happy Meal Box Toy 2026 Weedle BOX AND TOY ONLY",
+     "price": 8.75,
+     "item": 2.25,
+     "ship": 6.5,
+     "url": "https://www.ebay.com/itm/128248171768?_skw=mcdonalds+pokemon+2026+toy+Weedle&hash=item1ddc2fccf8:g:5kAAAeSwAbZrHeXN",
+     "below": 0.27,
+     "image": "https://i.ebayimg.com/images/g/5kAAAeSwAbZrHeXN/s-l225.jpg"
+    },
+    {
      "title": "2026 McDonald's Pokémon Happy Meal Toy Keychain Weedle",
      "price": 8.99,
      "item": 8.99,
@@ -6256,15 +6354,6 @@
      "url": "https://www.ebay.com/itm/227666439275?_skw=mcdonalds+pokemon+2026+toy+Weedle&hash=item3501fa2c6b:g:hooAAeSw0dxrJBvF",
      "below": 0.25,
      "image": "https://i.ebayimg.com/images/g/hooAAeSw0dxrJBvF/s-l225.jpg"
-    },
-    {
-     "title": "Pokémon 30th Anniversary WEEDLE McDonald's 2026 Happy Meal Toy (No Cards) *NEW*",
-     "price": 9.0,
-     "item": 9.0,
-     "ship": 0.0,
-     "url": "https://www.ebay.com/itm/206697860230?_skw=mcdonalds+pokemon+2026+toy+Weedle&hash=item3020270c86:g:iPgAAeSwNuBq9uLi",
-     "below": 0.249,
-     "image": "https://i.ebayimg.com/images/g/iPgAAeSwNuBq9uLi/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-08.png",
@@ -6273,17 +6362,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 11.98,
     "p25": 10.49,
-    "p75": 14.4,
+    "p75": 14.27,
     "low": 8.49,
-    "count": 76,
+    "count": 75,
     "cond": {
      "other": {
-      "median": 11.6,
+      "median": 11.5,
       "low": 8.49,
-      "count": 72
+      "count": 71
      },
      "sealed": {
       "median": 14.97,
@@ -6291,10 +6380,10 @@
       "count": 4
      }
     },
-    "total": 412,
-    "supply": 157,
+    "total": 411,
+    "supply": 154,
     "d1": 0.0,
-    "d30": 0.025
+    "d30": 0.0237
    }
   },
   "pokemon-toys-2026-09": {
@@ -6331,15 +6420,6 @@
      "image": "https://i.ebayimg.com/images/g/D~kAAeSw8CRq9iwV/s-l225.jpg"
     },
     {
-     "title": "McDonald's Pokemon Umbreon Happy Meal Premium Toy Clip 2026 30th Celebration",
-     "price": 9.99,
-     "item": 3.0,
-     "ship": 6.99,
-     "url": "https://www.ebay.com/itm/307354737830?_skw=mcdonalds+pokemon+2026+toy+Umbreon&hash=item478fc51ca6:g:WYcAAeSw3gtrMJ7l",
-     "below": 0.334,
-     "image": "https://i.ebayimg.com/images/g/WYcAAeSw3gtrMJ7l/s-l225.jpg"
-    },
-    {
      "title": "2026 McDonald’s Pokemon 30th Anniversary Happy Meal Umbreon Box",
      "price": 10.48,
      "item": 3.49,
@@ -6347,6 +6427,15 @@
      "url": "https://www.ebay.com/itm/860144577161?_skw=mcdonalds+pokemon+2026+toy+Umbreon&hash=itemc8449caa89:g:hgwAAeSw4YRrD52T",
      "below": 0.301,
      "image": "https://i.ebayimg.com/images/g/hgwAAeSw4YRrD52T/s-l225.jpg"
+    },
+    {
+     "title": "2026 McDonald's Pokemon Happy Meal Keychain Toys without Cards - Umbreon",
+     "price": 11.99,
+     "item": 5.0,
+     "ship": 6.99,
+     "url": "https://www.ebay.com/itm/267871950377?_skw=mcdonalds+pokemon+2026+toy+Umbreon&hash=item3e5e699629:g:SsIAAeSwEJdrH0cr",
+     "below": 0.2,
+     "image": "https://i.ebayimg.com/images/g/SsIAAeSwEJdrH0cr/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-09.png",
@@ -6355,28 +6444,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 14.99,
     "p25": 12.99,
-    "p75": 16.98,
+    "p75": 16.99,
     "low": 4.99,
-    "count": 62,
+    "count": 59,
     "cond": {
      "other": {
-      "median": 14.98,
+      "median": 14.99,
       "low": 4.99,
-      "count": 58
+      "count": 56
      },
      "sealed": {
-      "median": 19.24,
-      "low": 15.94,
-      "count": 4
+      "median": 21.99,
+      "low": 16.49,
+      "count": 3
      }
     },
-    "total": 372,
-    "supply": 115,
-    "d1": 0.0007,
-    "d30": 0.0853
+    "total": 371,
+    "supply": 109,
+    "d1": 0.0,
+    "d30": 0.0795
    }
   },
   "pokemon-toys-2026-10": {
@@ -6391,7 +6480,7 @@
      "item": 2.7,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/257861828031?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item3c09c33dbf:g:ruQAAeSw7Ehq~8x9",
-     "below": 0.274,
+     "below": 0.243,
      "image": "https://i.ebayimg.com/images/g/ruQAAeSw7Ehq~8x9/s-l225.jpg"
     },
     {
@@ -6400,7 +6489,7 @@
      "item": 2.95,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/128197101639?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item1dd9248847:g:YSEAAeSwUUNq-id7",
-     "below": 0.254,
+     "below": 0.221,
      "image": "https://i.ebayimg.com/images/g/YSEAAeSwUUNq-id7/s-l225.jpg"
     },
     {
@@ -6409,17 +6498,8 @@
      "item": 2.99,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/168867711766?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item27514ccb16:g:1boAAeSwkaNq-7DL",
-     "below": 0.25,
+     "below": 0.218,
      "image": "https://i.ebayimg.com/images/g/1boAAeSwkaNq-7DL/s-l225.jpg"
-    },
-    {
-     "title": "McDonald's Pokémon Torchic 2026 Happy Meal Mini Box Toy Keychain Only A31",
-     "price": 8.99,
-     "item": 2.99,
-     "ship": 6.0,
-     "url": "https://www.ebay.com/itm/327529671067?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item4c424a299b:g:100AAeSwHYprMZtN",
-     "below": 0.25,
-     "image": "https://i.ebayimg.com/images/g/100AAeSwHYprMZtN/s-l225.jpg"
     },
     {
      "title": "McDonald's 2026 Pokémon 30th Anniversary Happy Meal Toy - Torchic",
@@ -6427,8 +6507,17 @@
      "item": 3.0,
      "ship": 6.0,
      "url": "https://www.ebay.com/itm/128199583680?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item1dd94a67c0:g:2jsAAeSw7t5q-7sU",
-     "below": 0.249,
+     "below": 0.217,
      "image": "https://i.ebayimg.com/images/g/2jsAAeSw7t5q-7sU/s-l225.jpg"
+    },
+    {
+     "title": "McDonald's Pokemon Torchic Clip-on Character Holder Toy 2026 30th Celebration",
+     "price": 9.0,
+     "item": 3.0,
+     "ship": 6.0,
+     "url": "https://www.ebay.com/itm/307354738613?_skw=mcdonalds+pokemon+2026+toy+Torchic&hash=item478fc51fb5:g:BhEAAeSwvHhrMJ9i",
+     "below": 0.217,
+     "image": "https://i.ebayimg.com/images/g/BhEAAeSwvHhrMJ9i/s-l225.jpg"
     }
    ],
    "image": "assets/toys/pokemon-toys-2026-10.png",
@@ -6437,17 +6526,17 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 11.99,
+    "date": "2026-12-29",
+    "median": 11.49,
     "p25": 10.0,
     "p75": 12.99,
     "low": 8.7,
-    "count": 74,
+    "count": 69,
     "cond": {
      "other": {
-      "median": 11.99,
+      "median": 11.48,
       "low": 8.7,
-      "count": 73
+      "count": 68
      },
      "sealed": {
       "median": 12.95,
@@ -6455,10 +6544,10 @@
       "count": 1
      }
     },
-    "total": 400,
-    "supply": 148,
-    "d1": 0.0,
-    "d30": 0.035
+    "total": 404,
+    "supply": 139,
+    "d1": -0.0417,
+    "d30": -0.0097
    }
   },
   "pokemon-toys-2026-11": {
@@ -6473,7 +6562,7 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 18.25,
     "p25": 16.38,
     "p75": 21.47,
@@ -6491,10 +6580,10 @@
       "count": 4
      }
     },
-    "total": 155,
+    "total": 153,
     "supply": 21,
-    "d1": 0.2457,
-    "d30": 0.0684
+    "d1": 0.0,
+    "d30": 0.1036
    }
   },
   "pokemon-toys-2026-12": {
@@ -6505,11 +6594,11 @@
    "deals": [
     {
      "title": "Pokemon McDonald's 2026 30th Anniversary Happy Meal Toy Munchlax",
-     "price": 8.03,
+     "price": 8.09,
      "item": 2.1,
-     "ship": 5.93,
+     "ship": 5.99,
      "url": "https://www.ebay.com/itm/206725525367?_skw=mcdonalds+pokemon+2026+toy+Munchlax&hash=item3021cd2f77:g:~h4AAeSwikVrBh23",
-     "below": 0.269,
+     "below": 0.265,
      "image": "https://i.ebayimg.com/images/g/~h4AAeSwikVrBh23/s-l225.jpg"
     }
    ],
@@ -6519,28 +6608,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
-    "median": 10.99,
-    "p25": 9.93,
-    "p75": 13.86,
-    "low": 8.03,
-    "count": 72,
+    "date": "2026-12-29",
+    "median": 11.0,
+    "p25": 9.99,
+    "p75": 13.78,
+    "low": 8.09,
+    "count": 74,
     "cond": {
      "other": {
-      "median": 10.96,
-      "low": 8.03,
-      "count": 68
+      "median": 10.99,
+      "low": 8.09,
+      "count": 70
      },
      "sealed": {
-      "median": 13.92,
-      "low": 10.92,
+      "median": 13.98,
+      "low": 10.98,
       "count": 4
      }
     },
     "total": 415,
-    "supply": 149,
-    "d1": -0.0231,
-    "d30": -0.0474
+    "supply": 154,
+    "d1": 0.0009,
+    "d30": -0.0434
    }
   },
   "pokemon-toys-2026-13": {
@@ -6548,23 +6637,33 @@
    "set": "pokemon-toys-2026",
    "number": "13",
    "rarity": null,
-   "deals": [],
+   "deals": [
+    {
+     "title": "Minccino Pokemon 2026 McDonald's Happy Meal Toy Keychain Only",
+     "price": 9.99,
+     "item": 3.0,
+     "ship": 6.99,
+     "url": "https://www.ebay.com/itm/840257711402?_skw=mcdonalds+pokemon+2026+toy+Minccino&hash=itemc3a3432d2a:g:8A4AAeSwzWVrMuvy",
+     "below": 0.2,
+     "image": "https://i.ebayimg.com/images/g/8A4AAeSwzWVrMuvy/s-l225.jpg"
+    }
+   ],
    "image": "assets/toys/pokemon-toys-2026-13.png",
    "imageLink": "https://www.happymeal.com/",
    "imageCredit": "Official photo: happymeal.com",
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 12.49,
     "p25": 11.98,
     "p75": 15.0,
-    "low": 10.74,
+    "low": 9.99,
     "count": 53,
     "cond": {
      "other": {
       "median": 12.24,
-      "low": 10.74,
+      "low": 9.99,
       "count": 50
      },
      "sealed": {
@@ -6573,10 +6672,10 @@
       "count": 3
      }
     },
-    "total": 197,
+    "total": 196,
     "supply": 53,
-    "d1": -0.0385,
-    "d30": -0.0477
+    "d1": 0.0,
+    "d30": -0.0409
    }
   },
   "pokemon-toys-2026-14": {
@@ -6601,28 +6700,28 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 12.0,
-    "p25": 11.83,
-    "p75": 14.08,
+    "p25": 11.72,
+    "p75": 14.0,
     "low": 9.5,
-    "count": 54,
+    "count": 53,
     "cond": {
      "other": {
       "median": 12.0,
       "low": 9.5,
-      "count": 52
+      "count": 51
      },
      "sealed": {
-      "median": 21.95,
+      "median": 21.96,
       "low": 13.99,
       "count": 2
      }
     },
-    "total": 223,
-    "supply": 60,
-    "d1": -0.0188,
-    "d30": -0.0206
+    "total": 224,
+    "supply": 59,
+    "d1": 0.0,
+    "d30": -0.0191
    }
   },
   "pokemon-toys-2026-15": {
@@ -6683,7 +6782,7 @@
    "imageV": 2,
    "imageSource": "official",
    "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "median": 10.99,
     "p25": 9.5,
     "p75": 12.95,
@@ -6701,9 +6800,9 @@
       "count": 2
      }
     },
-    "total": 390,
-    "supply": 136,
-    "d1": -0.0009,
+    "total": 394,
+    "supply": 138,
+    "d1": 0.0,
     "d30": -0.0047
    }
   },
@@ -9830,5 +9929,5 @@
   }
  ],
  "calendar": [],
- "updated": "2026-12-28T16:36:54+00:00"
+ "updated": "2026-12-29T15:02:23+00:00"
 }
